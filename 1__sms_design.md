@@ -1,13 +1,13 @@
 > 웹 어플리케이션 디자인 (출처 : http://webframeworks.kr/tutorials/react/react-django-full-stack-spa/)
 # technical stack
 ### front-end
-* react
-* redux
-* react-router
+* react (https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
+* redux (https://velopert.com/3528)
+* react-router (https://github.com/MinSikSon/ARA/wiki/2_1__react_router)
 * google map API
 
 ### back-end
-* django
+* django (https://tutorial.djangogirls.org/ko/django/)
 * nodejs
 
 > <img src="http://webframeworks.kr/tutorials/react/imgs/20160823_react_django/SnippodStarterDemoAppArchitecture.png" width="100%"/>
