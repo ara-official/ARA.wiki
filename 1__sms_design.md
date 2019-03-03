@@ -1,0 +1,91 @@
+> 웹 어플리케이션 디자인 (출처 : http://webframeworks.kr/tutorials/react/react-django-full-stack-spa/)
+# technical stack
+### front-end
+* react
+* redux
+* react-router
+* google map API
+
+### back-end
+* django
+* nodejs
+
+> <img src="http://webframeworks.kr/tutorials/react/imgs/20160823_react_django/SnippodStarterDemoAppArchitecture.png" width="100%"/>
+
+* 위 img 를 살펴보면, 초기 view를 구성할 때는 nodejs 기반으로 정보를 loading 하고, 이후 user 발생하는 interaction은 django? 기반?으로 처리한다.
+* 속도가 중요할 경우(ex. 반응형 웹앱, router)에는 react + nodejs 조합으로 처리하고, 데이터 무결성 관련해서는 react + django 조합으로 처리한다.
+
+# Target
+### more than 2 people who want to meet together in the same place.
+
+# Flow : User Level (High Level Design)
+### Type.1 : guest 
+> {start web application} -> {typing the location} -> {click search button}
+-> {select a chat room from the list} -> {completed}
+
+### Type.2 : host 
+> {start web application} -> {click create button} -> {login sequence} -> {typing the location...}
+-> {click complete button} -> {wait for the people} -> {completed}
+
+# High Level Design(Lv1)
+* {start page} : loading
+* {SNS login page} : input box, login button, join button
+* {chat list page} : create button, search bar, map, list
+* {chat page} : # of participants, chat system, completed button(END)
+* {create page} : input box, create button
+
+> START <br>
+> -----↓----- <br>
+> {start page} <br>
+> -----↓----- <br>
+> {SNS login page} <br>
+> -----↓----- <br>
+> {chat list page} <br>
+> -----↓-----↘ <br>
+> {chat page} or {create page} <br>
+> -----↓-----↙ <br>
+> Completed
+> -----↓----- <br>
+> END <br>
+
+# Low Level Design(Lv2)
+### {start page}
+* (init)
+    1. progress bar. // [css, react]
+    2. loading initial web application view // from [css, react, nodejs, django] 
+
+### {SNS login page}
+* (init)
+    1. loading {SNS login page} view // [css, react, nodejs, SNS Login]
+* (action)
+    1. input login information in text box. // [css, react]
+    2. click login button. // send login information [css, react, SNS Login] 
+* reference : 1__SNS_login_적용_가이드 (https://github.com/ara-official/ARA/wiki/1__SNS_login_적용_가이드)
+
+### {chat list page}
+* (init)
+    1. loading initial web view // [css, react, nodejs]
+    2. get chat list data // [css, react, django]
+    3. display google map // [google API]
+* (action)
+    1. input text in search bar // [css, react]
+    2. get data and spray data to the list // [react, django]
+    3. display google map // [google API]
+
+### {chat page}
+* (join & init)
+    1. loading initial web view // [css, react, nodejs]
+    2. get status of chat room // [react, django]
+    3. get # of participants // [react, django]
+* (completed)
+    1. set status of chat room // [react, django]
+
+### {create page}
+* (init)
+    1. loading initial web page // [css, react, nodejs]
+* (action)
+    1. set status of chat room // [react]
+    2. click create button // [react, django]
+* (completed)
+    1. set status of chat room // [react, django]
+    2. move to chat page // [css, react, nodejs]
