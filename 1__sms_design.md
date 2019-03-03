@@ -1,4 +1,5 @@
-> 웹 어플리케이션 디자인 (출처 : http://webframeworks.kr/tutorials/react/react-django-full-stack-spa/)
+> ARA 웹 어플리케이션 디자인
+
 # technical stack
 ### front-end
 * react (https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
@@ -11,6 +12,7 @@
 * nodejs
 > nodejs 를 사용할 경우, end-to-end(front 부터 back 까지) 모두 javascript 로 구현할 수 있다는 장점이 있다.
 
+### 웹 앱 구성 예시 (출처 : http://webframeworks.kr/tutorials/react/react-django-full-stack-spa/)
 > <img src="http://webframeworks.kr/tutorials/react/imgs/20160823_react_django/SnippodStarterDemoAppArchitecture.png" width="100%"/>
 
 * 위 img 를 살펴보면, 초기 view를 구성할 때는 nodejs 기반으로 정보를 loading 하고, 이후 user 발생하는 interaction은 django? 기반?으로 처리한다.
