@@ -9,6 +9,7 @@
 ### back-end
 * django (https://tutorial.djangogirls.org/ko/django/)
 * nodejs
+> nodejs 를 사용할 경우, end-to-end(front 부터 back 까지) 모두 javascript 로 구현할 수 있다는 장점이 있다.
 
 > <img src="http://webframeworks.kr/tutorials/react/imgs/20160823_react_django/SnippodStarterDemoAppArchitecture.png" width="100%"/>
 
