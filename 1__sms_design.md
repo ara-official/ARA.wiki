@@ -16,7 +16,7 @@
 > <img src="http://webframeworks.kr/tutorials/react/imgs/20160823_react_django/SnippodStarterDemoAppArchitecture.png" width="100%"/>
 
 * 위 img 를 살펴보면, 초기 view를 구성할 때는 nodejs 기반으로 정보를 loading 하고, 이후 user 발생하는 interaction은 django? 기반?으로 처리한다.
-* 속도가 중요할 경우(ex. 반응형 웹앱, router)에는 react + nodejs 조합으로 처리하고, 데이터 무결성 관련해서는 react + django 조합으로 처리한다.
+> 예시 그림에서는 nodejs 서버 이외에 django 사용해서, REST API 서버를 이용한 서비스 제공할 수 있도록 했음.
 
 # Target
 ### more than 2 people who want to meet together in the same place.
