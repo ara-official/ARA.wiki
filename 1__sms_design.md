@@ -23,12 +23,12 @@
 
 # Flow : User Level (High Level Design)
 ### Type.1 : guest 
-> {start web application} -> {typing the location} -> {click search button}
--> {select a chat room from the list} -> {completed}
+> {start web application} -> {login sequence} -> {typing the location} -> {click search button}
+-> {select a chat room from the list} -> {wait for people} -> {completed}
 
 ### Type.2 : host 
-> {start web application} -> {click create button} -> {login sequence} -> {typing the location...}
--> {click complete button} -> {wait for the people} -> {completed}
+> {start web application} -> {login sequence} -> {click create button} -> {typing the location...}
+-> {click complete button} -> {wait for people} -> {completed}
 
 # High Level Design(Lv1)
 * {start page} : loading
