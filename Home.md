@@ -7,7 +7,8 @@
 >> 1. [0__project_plan](https://github.com/ara-official/ARA/wiki/0__project_plan)
 
 > front-end
->> 1. [???](input_url^_^)
+>> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__기본)
+>> 1. [react.js 기본 2](https://github.com/MinSikSon/ARA/wiki/1_3__기본_2)
 
 > back-end
 >> 1. [???](input_url^_^)
