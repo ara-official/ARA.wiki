@@ -1,6 +1,3 @@
-# 기존에 작성한 wiki page 가져오기
-* https://github.com/MinSikSon/ARA/wiki
-
 # Contents of Wiki
 > [Home](https://github.com/ara-official/ARA/wiki)
 
@@ -14,3 +11,6 @@
 >> 1. [1__SNS_login_적용_가이드](https://github.com/ara-official/ARA/wiki/1__SNS_login_적용_가이드)
 >> 1. [스크럼이란???](https://github.com/ara-official/ARA/wiki/스크럼이란???)
 >> 1. [중요__첫모임에서_생각해_볼_부분](https://github.com/ara-official/ARA/wiki/중요__첫모임에서_생각해_볼_부분)
+
+# 기존에 작성한 wiki page
+> [legacy wiki page](https://github.com/MinSikSon/ARA/wiki)
