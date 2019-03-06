@@ -12,6 +12,7 @@
 >> 1. [참고1 airbnb](https://www.airbnb.co.kr/)
 >> 1. [검색 filter](https://github.com/ara-official/ARA/wiki/front__filter_list_up)
 >> 1. [1차 스터디 목표](https://github.com/ara-official/ARA/wiki/Front__first_goal__2_weeks)
+>> 1. [css 참고자료](https://github.com/ara-official/ARA/wiki/front__css_reference)
 
 > back-end
 >> 1. [???](input_url^_^)
