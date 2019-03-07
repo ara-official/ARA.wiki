@@ -13,15 +13,11 @@
 >> 1. [검색 filter](https://github.com/ara-official/ARA/wiki/front__filter_list_up)
 >> 1. [1차 스터디 목표](https://github.com/ara-official/ARA/wiki/Front__first_goal__2_weeks)
 >> 1. [css 참고자료](https://github.com/ara-official/ARA/wiki/front__css_reference)
+>> 1. [RN 날씨앱 만들기](https://www.inflearn.com/course/%eb%a6%ac%ec%95%a1%ed%8a%b8-%eb%84%a4%ec%9d%b4%ed%8b%b0%eb%b8%8c/)
 
 > back-end
 >> 1. [???](input_url^_^)
 
 > etc
 >> 1. [1__sms_design](https://github.com/ara-official/ARA/wiki/1__sms_design)
->> 1. [1__SNS_login_적용_가이드](https://github.com/ara-official/ARA/wiki/1__SNS_login_적용_가이드)
->> 1. [스크럼이란???](https://github.com/ara-official/ARA/wiki/스크럼이란???)
->> 1. [중요__첫모임에서_생각해_볼_부분](https://github.com/ara-official/ARA/wiki/중요__첫모임에서_생각해_볼_부분)
-
-# 기존에 작성한 wiki page
-> [legacy wiki page](https://github.com/MinSikSon/ARA/wiki)
+>> 1. [1__SNS_login_적
