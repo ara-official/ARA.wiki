@@ -24,6 +24,7 @@
 
 > React Knowledge
 >> 1. [Why React use Virtual Dom??](https://github.com/ara-official/ARA/wiki/Front__dom_virtualdom)
+>> 1. [cross-env](https://github.com/ara-official/ARA/wiki/front__react_cross-env)
 
 > etc
 >> 1. [1__sms_design](https://github.com/ara-official/ARA/wiki/1__sms_design)
