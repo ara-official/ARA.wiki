@@ -7,10 +7,10 @@
 
 ### virtualdom필요성??
 
-사실 virtual dom 없이 그냥 dom으로 모든 작업이 가능 ### 하지만!!
-virtual dom을 사용하면 dom의 flow를 줄여준다.
-dom의 flow 간단히 요약하자면
-
+사실 virtual dom 없이 그냥 dom으로 모든 작업이 가능<br>
+하지만!! <br>
+virtual dom을 사용하면 dom의 flow를 줄여준다.<br>
+dom의 flow 간단히 요약하자면<br>
 
 * DOM Tree 생성 -> Render Tree 생성 -> 스타일 정보를 계산(attach 함수) -> 레이아웃 과정(스크린 좌표 등 ui 표현에 사용) ->  paint() 스크린에 그림
 
@@ -27,5 +27,5 @@ dom의 flow 간단히 요약하자면
 ***
 
 
-참조 : https://velopert.com/3236
-참조 : https://thebook.io/006946/ch01/02/01/01/
+참조 : https://velopert.com/3236 <br>
+참조 : https://thebook.io/006946/ch01/02/01/01/ <br>
