@@ -15,8 +15,10 @@
 >> 1. [css 참고자료](https://github.com/ara-official/ARA/wiki/front__css_reference)
 >> 1. [RN 날씨 앱 만들기](https://www.inflearn.com/course/%eb%a6%ac%ec%95%a1%ed%8a%b8-%eb%84%a4%ec%9d%b4%ed%8b%b0%eb%b8%8c/)
 >> 1. [RN 날씨 앱 만들기 정리글](https://github.com/ara-official/ARA/wiki/front__RN_summary)
+
 >>> react
 >>> 1. [이벤트 제어하기 - React](https://github.com/ara-official/ARA/wiki/front__react__event_handle)
+
 >>> redux
 >>> 1. [redux 왜 쓸까?](https://github.com/ara-official/ARA/wiki/front__react_redux)
 
