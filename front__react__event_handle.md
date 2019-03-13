@@ -3,3 +3,7 @@
 ### e.preventDefault();
 * event handler 시작 부분에 꼭 넣어줘야 한다.
 * 안그러면........ 시작 화면 만 보이게 되는 악몽이..
+
+### 이벤트 핸들러에 인수 전달하기
+* 예시
+> <button onClick={(e) => this.deleteRow(id, e)}>Delete Row</button>
