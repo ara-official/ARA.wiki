@@ -21,6 +21,7 @@
 
 >>> redux
 >>> 1. [redux 왜 쓸까?](https://github.com/ara-official/ARA/wiki/front__react_redux)
+>>> 1. [redux 적용 가이드](https://d2.naver.com/helloworld/1848131)
 
 > back-end
 >> 1. [???](input_url^_^)
@@ -35,4 +36,3 @@
 > etc
 >> 1. [1__sms_design](https://github.com/ara-official/ARA/wiki/1__sms_design)
 >> 1. [1__SNS_login_적용_가이드](https://github.com/ara-official/ARA/wiki/1__SNS_login_적용_가이드)
-
