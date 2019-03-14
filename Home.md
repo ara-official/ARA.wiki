@@ -29,6 +29,9 @@
 > Refactoring
 >> 1. [Summary](https://github.com/ara-official/ARA/wiki/Refactoring(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81))
 
+> test
+>> 1. [유닛 테스트에 대한 생각](https://blog.outsider.ne.kr/1275)
+
 > React Knowledge
 >> 1. [Why React use Virtual Dom??](https://github.com/ara-official/ARA/wiki/Front__dom_virtualdom)
 >> 1. [cross-env](https://github.com/ara-official/ARA/wiki/front__react_cross-env)
