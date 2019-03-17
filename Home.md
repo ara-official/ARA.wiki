@@ -6,6 +6,9 @@
 >> 1. [0__Reference_Web_Application](https://github.com/ara-official/ARA/wiki/0__Reference-Web-Application)
 >> 1. [0__project_plan](https://github.com/ara-official/ARA/wiki/0__project_plan)
 
+> week
+>> 1. [week_3__설계](https://github.com/ara-official/ARA/wiki/week_3__설계)
+
 > front-end
 >> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
 >> 1. [react.js 기본 2](https://github.com/MinSikSon/ARA/wiki/1_3__react_기본_2)
