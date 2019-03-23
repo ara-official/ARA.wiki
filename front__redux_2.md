@@ -88,6 +88,23 @@
 
 # 카운터 구현하기
 * 아직 안읽음!!
+### counter 모듈 작성
+* <code>src/store/modules/counter.js</code>
+* // code
+* Redux 매뉴얼에서는 action과 reducer를 다른 파일에 작성하여 관리하는 것을 알려주는데.. -> 이렇게 하면 새 action을 추가할 때마다 두 개의 파일을 만들어야 한다는 불편함이 있다
+* 한 파일에 action과 reducer를 작성!! -> Ducks 구조라고 부른다.
 
+### redux-actions의 createAction과 handleActions 사용하기
+* <code>src/store/moduels/counter.js</code>
 
+### combineReducers로 리듀서 합치기
+
+### 'store 만드는 함수' 만들기
+* store를 만드는 함수 configure를 만들어서 내보내주겠..
+* <code>src/store/configure.js</code>
+> 개발 편의 위해 redux-devtools라는 크롬 익스텐션 설치해보자~
+
+### 
  
+
+
