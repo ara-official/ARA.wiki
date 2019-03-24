@@ -2,9 +2,11 @@
 > [Home](https://github.com/ara-official/ARA/wiki)
 
 > project
+>> 1. [0__project_purpose - 최재훈](https://github.com/ara-official/ARA/wiki/0__project_purpose)
 >> 1. [0__position](https://github.com/ara-official/ARA/wiki/0__position)
 >> 1. [0__Reference_Web_Application](https://github.com/ara-official/ARA/wiki/0__Reference-Web-Application)
 >> 1. [0__project_plan](https://github.com/ara-official/ARA/wiki/0__project_plan)
+
 
 > week
 >> 1. [week_3_4__설계](https://github.com/ara-official/ARA/wiki/week_3_4__설계)
