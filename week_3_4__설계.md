@@ -6,7 +6,7 @@
     * example : <img src="https://github.com/ara-official/ARA/blob/master/front-end/img/%5Bfront-end%5Dlogical%20flow%20chart%20example.png?raw=true"/>
 * REST API
     * 산출물 : 요구명세서(REST API 이용, front-end에서 back-end로 던져줄 command 정의)
-* ARA Project 목적 정리
+* (작성 완료) ARA Project 목적 정리
     * 담당 : **최재훈**
 
 ### back-end
