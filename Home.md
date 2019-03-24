@@ -10,7 +10,7 @@
 
 > week
 >> 1. [week_3_4__설계](https://github.com/ara-official/ARA/wiki/week_3_4__설계)
->>> 1. [0_front__logic_flow_chart](https://github.com/ara-official/ARA/wiki/0_front__logic_flow_chart)
+>>> 1. [0_front__logic_flow_chart - 손민식, 최재훈](https://github.com/ara-official/ARA/wiki/0_front__logic_flow_chart)
 >>> 1. [0_back__logic_flow_chart](https://github.com/ara-official/ARA/wiki/0_back__logic_flow_chart)
 
 > front-end
