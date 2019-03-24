@@ -104,7 +104,8 @@
 * <code>src/store/configure.js</code>
 > 개발 편의 위해 redux-devtools라는 크롬 익스텐션 설치해보자~
 
-### 
+### React 앱에 Redux 적용하기
+
  
 
 
