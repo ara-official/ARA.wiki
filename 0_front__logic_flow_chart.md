@@ -3,9 +3,10 @@
 
 ### REST API 사용하는 case 요약 // REST API를 몰라서 우선 서술함
 1. front-end -> back-end 요청 (request)
-    * `CMD` 에 대한 `목적지` 및 `특정 시간` 두 가지 처리 // 3 가지 변수를 server에 전달
+    * 3 가지 변수(`CMD`, `목적지` 및 `특정 시간`)를 server(back-end)에 전달
 2. back-end -> front-end 응답 (response)
-    * 위 3가지 변수에 대한 처리 후 list 형태의 data를 front-end에 전달
+    * 위 3가지 변수에 대한 처리 후, 처리 결과를 list 형태로 front-end에 전달
+> front-end와 back-end가 연결되는 통로?는 한 곳이면 된다.
 
 ### front-end 와 back-end 간 data 전달 예시
 > front-end 와 back-end 간의 의존성을 없애기 위한 설계 필요
