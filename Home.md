@@ -7,11 +7,16 @@
 >> 1. [0__Reference_Web_Application](https://github.com/ara-official/ARA/wiki/0__Reference-Web-Application)
 >> 1. [0__project_plan](https://github.com/ara-official/ARA/wiki/0__project_plan)
 
-
 > week
 >> 1. [week_3_4__설계](https://github.com/ara-official/ARA/wiki/week_3_4__설계)
 >>> 1. [0_front__logic_flow_chart - 손민식, 최재훈](https://github.com/ara-official/ARA/wiki/0_front__logic_flow_chart)
 >>> 1. [0_back__logic_flow_chart](https://github.com/ara-official/ARA/wiki/0_back__logic_flow_chart)
+
+> REST API
+>> 1. [REST 기본](https://github.com/ara-official/ARA/wiki/REST_API__1_1__Basic)
+>> 1. [REST 특성](https://github.com/ara-official/ARA/wiki/REST_API__1_2__Features)
+>> 1. [REST URL 기능 별 구성법](https://github.com/ara-official/ARA/wiki/REST_API__1_3__Design_Guide)
+>> 1. [REST 결함](https://github.com/ara-official/ARA/wiki/REST_API__1_4__Defect)
 
 > front-end
 >> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
@@ -47,12 +52,6 @@
 > React Knowledge
 >> 1. [Why React use Virtual Dom??](https://github.com/ara-official/ARA/wiki/Front__dom_virtualdom)
 >> 1. [cross-env](https://github.com/ara-official/ARA/wiki/front__react_cross-env)
-
-> REST API
->> 1. [REST 기본](https://github.com/ara-official/ARA/wiki/REST_API__1_1__Basic)
->> 1. [REST 특성](https://github.com/ara-official/ARA/wiki/REST_API__1_2__Features)
->> 1. [REST URL 기능 별 구성법](https://github.com/ara-official/ARA/wiki/REST_API__1_3__Design_Guide)
->> 1. [REST 결함](https://github.com/ara-official/ARA/wiki/REST_API__1_4__Defect)
 
 > etc
 >> 1. [1__sms_design](https://github.com/ara-official/ARA/wiki/1__sms_design)
