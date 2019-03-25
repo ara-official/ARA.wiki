@@ -43,9 +43,28 @@
 > ????? 마이크로 서비스 아키텍쳐의 api gateway, HA proxy, apache reverse proxy
 
 # REST 안티 패턴
+* REST 디자인 시 하지 말아야 할 것들.
 ### GET/POST를 이용한 터널링
-
+* 가장 나쁜 디자인 중 하나임.
+* GET 터널링 예시
+    * `http://myweb/users?method=update&id=terry`
+    * 전형적인 GET을 이용한 터널링
+    * 메소드의 실제 동작은 리소스를 업데이트 하는 내용인데, HTTP PUT을 사용하지 않고, GET에 쿼리 파라미터로 `method=update`라고 넘겨서, 이 메서드가 수정 메서드임을 명시했다.
+> 터널링 : ?
+* 대단히 안좋은 디자인 -> HTTP 메서드 사상을 따르지 않았기 때문 -> REST라고 부를 수 없고 **웹 캐쉬 인프라 등도 사용이 불가능 하다**
+* POST 터널링 예시
+    * Insert(Create)성 operation이 아닌데도 불구하고, json 바디에 operation 명령을 넘기는 형태
+    * 특정 사용자 정보를 가지고 오는 API를 아래와 같이 POST를 이용해서 만드는 경우
+<pre><code>
+HTTP POST, http://myweb/users/
+{
+    "getuser":{
+        "id":"terry"
+    }
+}
+</code></pre>
 
 ### Self-descriptiveness 속성을 사용하지 않음
+* ...self-descriptivenss 속성을 깨먹은 대표적인 예시가, 위의 GET/POST 터널링이다.
 
 ### HTTP Response code를 사용하지 않음
