@@ -51,8 +51,8 @@
 > REST API
 >> 1. [REST 기본](https://github.com/ara-official/ARA/wiki/REST_API__1_1__Basic)
 >> 1. [REST 특성](https://github.com/ara-official/ARA/wiki/REST_API__1_2__Features)
->> 1. []()
->> 1. []()
+>> 1. [REST URL 기능 별 구성법](https://github.com/ara-official/ARA/wiki/REST_API__1_3__Design_Guide)
+>> 1. [REST 결함](https://github.com/ara-official/ARA/wiki/REST_API__1_4__Defect)
 
 > etc
 >> 1. [1__sms_design](https://github.com/ara-official/ARA/wiki/1__sms_design)
