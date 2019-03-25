@@ -1,6 +1,6 @@
 > 출처 : [REST API의 이해와 설계-#1 개념 소개](https://bcho.tistory.com/953)
 
-### REST (REpresentational Safe Transfer)
+## REST (REpresentational Safe Transfer)
 * 웹의 장점을 최대한 활용할 수 있는 네트워크 기반의 아키텍쳐
 * 리소스 지향 아키텍쳐 스타일
 
@@ -23,7 +23,7 @@ HTTP POST , http://myweb/users/
     * 메서드 : HTTP Post
     * 메시지 : 디테일 한 내용, json 문서 이용해서 표현
 
-### HTTP 메서드
+## HTTP 메서드
 * REST 에서는 4 가지 HTTP 메서드를 사용한다.
     * POST == create
     * GET == select
@@ -34,7 +34,7 @@ HTTP POST , http://myweb/users/
 * GET, PUT, DELETE -> idempotent O
 > idempotent : 여러 번 수행해도 결과가 같은 경우를 의미. REST API 호출 실패 시, idempotent한 메서드라면 그냥 다시 메서드를 수행해주면 된다. 아닐 경우, state를 원복해줘야 한다.
 
-### REST의 리소스
+## REST의 리소스
 * 모든 것을 리소스, 즉, 명사로 표현한다.
 * 각 세부 리소스에는 id를 붙인다.
     * 예시 : 사용자라는 리소스 타입을 `http://myweb/users` 라고 정의했으면, terry라는 id를 갖는 리소스는 `http://myweb/users/terry` 라는 형태로 정의한다.
@@ -43,6 +43,39 @@ HTTP POST , http://myweb/users/
     * 동사형을 명사형으로 바꿔보자 -> `Push 메시지 요청을 생성한다` -> `POST /myweb/push` 와 같은 명사형으로 정의 가능
 > 물론 모든 형태의 명령이 명사형으로 정의 가능하지는 않다고 한다. -> 되도록이면 명사형으로 정의하는게 **REST 형태의 디자인**임.
 
+* REST API 예제
+    * `http://myweb/users` 라는 리소스를, 이름은 terry, 주소는 seoul 이라는 내용(메시지)로 HTTP Post를 이용해서 생성하는 정의
+<pre><code>
+HTTP Post, http://myweb/users
+{
+    "name":"terry",
+    "address":"seoul"
+}
+</code></pre>
 
+### 조회
+* `http://myweb/users` 라는 사용자 리소스 중에서, id가 "terry"인 사용자 정보를 조회해오는 방식
+<pre><code>
+HTTP Get, http://myweb/users/terry
+</code></pre>
 
+* `http://myweb/users` 라는 사용자 리소스 중에서, id가 
+"terry"인 사용자 정보에 대해서, 주소를 "suwon"으로 수정하는 방식
+<pre><code>
+HTTP Put, http://myweb/users/terry
+{
+    "name":"terry",
+    "address":"suwon"
+}
+</code></pre>
+
+### 삭제
+* `http://myweb/users` 라는 사용자 리소스 중에서, id가 
+"terry"인 사용자 정보를 삭제
+<pre><code>
+HTTP DELETE, http://myweb/users/terry
+</code></pre>
+
+## 정리
+> API 정의를 보면 상당히 간단하다 -> 단순하게 리소스를 URI로 정해준 다음, 거기에 HTTP 메서드를 시용해서 CRUD를 구현 -> 메시지를 json으로 표현 -> http body에 실어 보냄
 
