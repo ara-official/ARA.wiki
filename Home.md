@@ -49,7 +49,10 @@
 >> 1. [cross-env](https://github.com/ara-official/ARA/wiki/front__react_cross-env)
 
 > REST API
->> 1. ...
+>> 1. [REST 기본](https://github.com/ara-official/ARA/wiki/REST_API__1_1__Basic)
+>> 1. [REST 특성](https://github.com/ara-official/ARA/wiki/REST_API__1_2__Features)
+>> 1. []()
+>> 1. []()
 
 > etc
 >> 1. [1__sms_design](https://github.com/ara-official/ARA/wiki/1__sms_design)
