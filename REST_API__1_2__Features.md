@@ -68,3 +68,6 @@ HTTP POST, http://myweb/users/
 * ...self-descriptivenss 속성을 깨먹은 대표적인 예시가, 위의 GET/POST 터널링이다.
 
 ### HTTP Response code를 사용하지 않음
+* http response code를 충실히 따르지 않고 -> 성공은 200, 실패는 500 이렇게 딸랑 1~2 개의 HTTP response code 만 사용하는 경우
+* 심한 경우는, 에러도 HTTP response code 200 으로 정의 한 후 별도의 에러 메시지를 200 response code 와 함께 보내는 경우임
+    * 이 경우, REST 디자인 사상에 어긋나고 self-descriptiveness 에도 어긋난다.
