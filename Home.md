@@ -36,6 +36,7 @@
 >>> redux
 >>> 1. [redux 왜 쓸까? - 1](https://github.com/ara-official/ARA/wiki/front__redux)
 >>> 1. [redux 왜 쓸까? - 2](https://github.com/ara-official/ARA/wiki/front__redux_2)
+>>> 1. [redux 써보기!!!](https://github.com/ara-official/ARA/wiki/front__redux_3)
 >>> 1. [redux 적용 가이드](https://d2.naver.com/helloworld/1848131)
 
 >>> css
