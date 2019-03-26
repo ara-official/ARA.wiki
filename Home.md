@@ -20,9 +20,6 @@
 >> 1. [REST 보안 - 아직 미작성](https://github.com/ara-official/ARA/wiki/REST_API__1_5__security)
 
 > front-end
->> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
->> 1. [react.js 기본 2](https://github.com/MinSikSon/ARA/wiki/1_3__react_기본_2)
->> 1. [react.js 기본 3 - JSX](https://github.com/MinSikSon/ARA/wiki/1_4__React_기본_3__JSX)
 >> 1. [참고1 airbnb](https://www.airbnb.co.kr/)
 >> 1. [검색 filter](https://github.com/ara-official/ARA/wiki/front__filter_list_up)
 >> 1. [1차 스터디 목표](https://github.com/ara-official/ARA/wiki/Front__first_goal__2_weeks)
@@ -31,9 +28,12 @@
 >> 1. [RN 날씨 앱 만들기 정리글](https://github.com/ara-official/ARA/wiki/front__RN_summary)
 
 >>> react
+>>> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
+>>> 1. [react.js 기본 2](https://github.com/MinSikSon/ARA/wiki/1_3__react_기본_2)
+>>> 1. [react.js 기본 3 - JSX](https://github.com/MinSikSon/ARA/wiki/1_4__React_기본_3__JSX)
 >>> 1. [이벤트 제어하기 - React](https://github.com/ara-official/ARA/wiki/front__react__event_handle)
 
->>> redux
+>>> [redux](https://dobbit.github.io/redux/)
 >>> 1. [redux 왜 쓸까? - 1. redux의 state 관리](https://github.com/ara-official/ARA/wiki/front__redux)
 >>> 1. [redux 왜 쓸까? - 2. redux의 3가지 규칙](https://github.com/ara-official/ARA/wiki/front__redux_2)
 >>> 1. [redux 써보기!!!](https://github.com/ara-official/ARA/wiki/front__redux_3)
