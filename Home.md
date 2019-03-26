@@ -17,6 +17,7 @@
 >> 1. [REST 특성](https://github.com/ara-official/ARA/wiki/REST_API__1_2__Features)
 >> 1. [REST URL 기능 별 구성법](https://github.com/ara-official/ARA/wiki/REST_API__1_3__Design_Guide)
 >> 1. [REST 결함](https://github.com/ara-official/ARA/wiki/REST_API__1_4__Defect)
+>> 1. [REST 보안 - 아직 미작성](https://github.com/ara-official/ARA/wiki/REST_API__1_5__security)
 
 > front-end
 >> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
