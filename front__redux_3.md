@@ -4,50 +4,50 @@
 
 # React에서 Redux 사용하기
 > 편하게 사용하기 위한 방법.. 배워본다
-### 프로젝트 클론
+* counter 랑 todo list 만들어 보는 예제임.
+
+## 프로젝트 클론
 * 실습용 Redux 템플릿 프로젝트 사용..
 <pre><code>$ git clone https://github.com/vlpt-playground/begin-redux.git</code></pre>
 
-* 패키지 설치
+* 필요한 패키지 설치
 <pre><code>$ yarn # 혹은 npm install</code></pre>
 
-* 실행
+* react 프로젝트 실행
 <pre><code>$ yarn start</code></pre>
 
 * 프로젝트로 앞으로 구현해 볼 두 가지 프로그램
     * 숫자 올리고 내리는 Count
     * TODO List
 
-### 현재 state 살펴보기
+## 현재 프로젝트 설정 살펴보기
 > 아래와 같은 작업이 이뤄진 후..
 1. 나는 절대 경로... 말고 상대 경로로 수정해서 사용할 예정..
-    * 나중에, 수정해야지~
 2. 패키지 설치
     * redux
     * react-redux
     * redux-actions
     * immutable
 3. 불필요한 파일 제거
-4. 주요 component 생성 및 root component 생성
+    * App.js
+    * App.css
+    * App.test.js
+    * logo.svg
+4. **주요 component 생성 및 root component 생성**
     * components/
         * App.js
-        * AppTemplate.js
-        * Counter.js
-        * Todos.js
+        * AppTemplate.js &emsp; //두 가지 화면을 한 화면에 레이아웃 해주는 역할
+        * Counter.js     &emsp; //view 만 보여주는 component
+        * Todos.js       &emsp; //view 만 보여주는 component
+            > View 만 보여주기 위해 만들어진 component는 **presentational component**라고 부른다.
     * Containers/
         * CounterContainer.js
         * TodosContainer.js
-    * Root.js
-> AppTemplate : 두 가지 화면을 한 화면에 레이아웃 해주는 역할<br/>
-> Counter와 Todos : view<br/>
-> Root : 프로젝트 최상위 component
+            > CounterContainer와 TodosContainer는 현재 비어있는 component 들이고 이것들은 나중에 Redux와 연동 해 줄 component <br>
+            > Redux와 연동되는 component를 **container component**라고 부른다.
+    * Root.js            &emsp; //프로젝트 **최상위** component
 
-* 설명
-    * CounterContainer와 TodosContainer는 현재 비어있는 component 들이고 이것들은 나중에 Redux와 연동 해 줄 component
-    * Redux와 연동되는 component를 **container component**라고 부른다.
-    * View 만 보여주기 위해 만들어진 component는 **presentational component**라고 부른다.
-
-5. Redux 관련 코드를 작성할 파일 생성
+5. **Redux 관련 코드를 작성할 파일 생성**
     * store
         * modules
             * counter.js
@@ -66,23 +66,23 @@
 
 # 카운터 구현하기
 * 아직 안읽음!!
-### counter 모듈 작성
+## counter 모듈 작성
 * <code>src/store/modules/counter.js</code>
 * // code
 * Redux 매뉴얼에서는 action과 reducer를 다른 파일에 작성하여 관리하는 것을 알려주는데.. -> 이렇게 하면 새 action을 추가할 때마다 두 개의 파일을 만들어야 한다는 불편함이 있다
 * 한 파일에 action과 reducer를 작성!! -> Ducks 구조라고 부른다.
 
-### redux-actions의 createAction과 handleActions 사용하기
+## redux-actions의 createAction과 handleActions 사용하기
 * <code>src/store/moduels/counter.js</code>
 
-### combineReducers로 리듀서 합치기
+## combineReducers로 리듀서 합치기
 
-### 'store 만드는 함수' 만들기
+## 'store 만드는 함수' 만들기
 * store를 만드는 함수 configure를 만들어서 내보내주겠..
 * <code>src/store/configure.js</code>
 > 개발 편의 위해 redux-devtools라는 크롬 익스텐션 설치해보자~
 
-### React 앱에 Redux 적용하기
+## React 앱에 Redux 적용하기
 
  
 
