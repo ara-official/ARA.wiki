@@ -227,13 +227,146 @@ export default configure;
 > 개발 편의 위해 redux-devtools라는 크롬 익스텐션 설치해보자~
 
 ## 'store 만드는 함수' 만들기 : `src/store/index.js`
+* configure 함수를 사용하여 스토어를 만들고, 내보내 준다.
 <pre><code>
 import configure from './configure';
 export default configure();
 </code></pre>
 
-## React 앱에 Redux 적용하기
+## React 앱에 Redux 적용하기 : `src/Root.js`
+* React 어플리케이션에 Redux를 적용할 때 -> react-redux에 들어있는 **Provider**를 사용한다.
+* 프로젝트 최상위 컴포넌트인 Root 컴포넌트에 Provider와 위에서 만든 store 적용.
+<pre><code>
+import React from 'react';
+import { Provider } from 'react-redux';
+import store from './store';
 
+import App from './components/App';
+
+const Root = () =&gt; {
+  return (
+    &lt;Provider store={store}&gt;
+      &lt;App /&gt;
+    &lt;/Provider&gt;
+  );
+};
+
+export default Root;
+</code></pre>
  
+
+## CounterContainer 컴포넌트 만들기 : `src/containers/CounterContainer.js`
+* Redux와 연동된 컴포넌트인 CounterContainer 컴포넌트
+* 컴포넌트를 만든 뒤 Counter를 불러온 뒤 렌더링
+
+<pre><code>
+import React, { Component } from 'react';
+import Counter from 'components/Counter';
+import { connect } from 'react-redux';
+import * as counterActions from 'store/modules/counter';
+
+class CounterContainer extends Component {
+  handleIncrement = () => {
+    this.props.increment();
+  }
+
+  handleDecrement = () => {
+    this.props.decrement();
+  }
+  
+  render() {
+    const { handleIncrement, handleDecrement } = this;
+    const { number } = this.props;
+
+    return (
+      &lt;Counter 
+        onIncrement={handleIncrement}
+        onDecrement={handleDecrement}
+        number={number}
+      /&gt;
+    );
+  }
+}
+
+// props 값으로 넣어 줄 상태를 정의해줍니다.
+const mapStateToProps = (state) =&gt; ({
+  number: state.counter.number
+});
+
+// props 값으로 넣어 줄 액션 함수들을 정의해줍니다
+const mapDispatchToProps = (dispatch) =&gt; ({
+  increment: () =&gt; dispatch(counterActions.increment()),
+  decrement: () =&gt; dispatch(counterActions.decrement())
+})
+
+// 컴포넌트를 리덕스와 연동 할 떄에는 connect 를 사용합니다.
+// connect() 의 결과는, 컴포넌트에 props 를 넣어주는 함수를 반환합니다.
+// 반환된 함수에 우리가 만든 컴포넌트를 넣어주면 됩니다.
+export default connect(mapStateToProps, mapDispatchToProps)(CounterContainer);
+</code></pre>
+    * 설명
+        > mapStateToProps : store의 상태를 파라미터로 받아오는 함수. 컴포넌트에 상태로 넣어줄 props를 반환.
+        > mapDispatchToProps : dispatch를 파라미터로 받아오는 함수. 컴포넌트에 넣어줄 액션 함수들을 반환
+
+* mapStateToProps 함수와 mapDispathToProps 함수를 그냥 connect 내부에서 정의해도 된다.
+<pre><code>
+export default connect(
+  (state) =&gt; ({
+    number: state.counter.number
+  }), 
+  (dispatch) =&gt; ({
+    increment: () =&gt; dispatch(counterActions.increment()),
+    decrement: () =&gt; dispatch(counterActions.decrement())
+  })
+)(CounterContainer);
+</code></pre>
+
+* 위의 `dispatch(actionCreator())` 형식을 좀 더 간단하게 할 수도 있다.
+    * redux의 bindActionCreator 함수를 사용 -> bindActionCreators의 결과물을 CounterActions라는 props로 넣어줬다.
+    * 그에 따라 메소드 들도 조금씩 바꿔줘야 한다.
+<pre><code>
+...
+
+class CounterContainer extends Component {
+  handleIncrement = () =&gt; {
+    const { CounterActions } = this.props;
+    CounterActions.increment();
+  }
+  handleDecrement = () =&gt; {
+    const { CounterActions } = this.props;
+    CounterActions.decrement();
+  }
+
+...
+
+export default connect(
+  (state) =&gt; ({
+    number: state.counter.number
+  }), 
+  (dispatch) =&gt; bindActionCreators(counterActions, dispatch)
+)(CounterContainer);
+</code></pre>
+
+
+* 위 CounterContainer 컴포넌트를 App에서 불러와서 기존의 Counter를 대체
+<pre><code>
+import React, { Component } from 'react';
+import CounterContainer from 'containers/CounterContainer';
+import AppTemplate from './AppTemplate';
+import Todos from './Todos';
+
+class App extends Component {
+  render() {
+    return (
+      &lt;AppTemplate
+        counter={&lt;CounterContainer /&gt;}
+        todos={&lt;Todos /&gt;}
+      /&gt;
+    );
+  }
+}
+
+export default App;
+</code></pre>
 
 
