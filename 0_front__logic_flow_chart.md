@@ -36,4 +36,55 @@ order by 동행_글_약속_시간; </br>
 * Postman 활용
     * https://rwd337.tistory.com/173
 
+### REST API Command 예시
+* 앞서 작성한 쿼리
+<pre><code>
+select * 
+where front.목적지 == DB.목적지 and front.특정_시간 <= DB.동행_글_약속_시간 
+from 동행_등록글_table 
+order by 동행_글_약속_시간; 
+</code></pre>
+<br>
+를 아래와 같이 REST API command 로 바꿔보자면 (client -> server 로 보내는 command) 
+<br><br>
 
+`GET http:://{server-ip}/location?{location_value}/time?{time_value}`
+> `{}` 부분은 변수
+
+* 처럼 된다. 
+* 그리고, server 쪽에서는 client로부터 받은 두 가지 데이터(location 과 time)를 이용해서, client에 아래와 같은 json 형식의 response를 보내주면 된다.
+<pre><code>
+[
+    {
+        "id":"1",
+        "location":{location_value},
+        "time":{time_value},
+        "date":{date_value},
+        "title":{title_value},
+        "hashtag":[
+            {value1}, {value2} ...
+        ],
+        "hostname":{hostname_value},
+        "purpose":{purpose_value},
+        "numofppl":{numofppl_value},
+        "etc":[...]
+    },
+    {
+        "id":"2",
+        "location":{location_value},
+        "time":{time_value},
+        "date":{date_value},
+        "title":{title_value},
+        "hashtag":[
+            {value1}, {value2} ...
+        ],
+        "hostname":{hostname_value},
+        "purpose":{purpose_value},
+        "numofppl":{numofppl_value},
+        "etc":[...]
+    },
+    ...
+]
+</code></pre>
+
+-끝-
