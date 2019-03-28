@@ -1,5 +1,4 @@
 > 출처 : [리덕스(Redux)를 왜 쓸까? 그리고 리덕스를 편하게 사용하기 위한 발악 (ii)](https://velopert.com/3533)
-
 * 위 글의 후반부 정리 글
 
 # React에서 Redux 사용하기
@@ -68,7 +67,8 @@
 # 카운터 구현하기
 * 다시 읽고 정리~
 
-## counter 모듈 작성 : `src/store/modules/counter.js`
+## counter 컴포넌트 작성 : `components/counter.js`
+* counter.js component 에서는 숫자값 number와 값 증가/감소 함수 onIncrement 와 onDecrement를 props로 받아온다.
 <pre><code>
 import React from 'react';
 
@@ -93,17 +93,144 @@ Counter.defaultProps = {
 export default Counter;
 </code></pre>
 
+
+## counter 모듈 작성 : `src/store/modules/counter.js`
+<pre><code>
+////////////////////////////////////////////////////////
+// 액션
+// 액션 타입을 정의해줍니다.
+const INCREMENT = 'counter/INCREMENT';
+const DECREMENT = 'counter/DECREMENT';
+
+// 액션 생성 함수를 만듭니다.
+// 이 함수들은 나중에 다른 파일에서 불러와야 하므로 내보내줍니다.
+export const increment = () =&gt; ({ type: INCREMENT });
+export const decrement = () =&gt; ({ type: DECREMENT });
+
+// 모듈의 초기 상태를 정의합니다.
+const initialState = {
+  number: 0
+};
+
+////////////////////////////////////////////////////////
+// 리듀서
+// 리듀서를 만들어서 내보내줍니다.
+export default function reducer(state = initialState, action) {
+  // 리듀서 함수에서는 액션의 타입에 따라 변화된 상태를 정의하여 반환합니다.
+  // state = initialState 이렇게 하면 initialState 가 기본 값으로 사용됩니다.
+  switch(action.type) {
+    case INCREMENT:
+      return { number: state.number + 1 };
+    case DECREMENT:
+      return { number: state.number - 1 };
+    default:
+      return state; // 아무 일도 일어나지 않으면 현재 상태를 그대로 반환합니다.
+  }
+}
+</code></pre>
+
 * Redux 매뉴얼에서는 action과 reducer를 다른 파일에 작성하여 관리하는 것을 알려주는데.. -> 이렇게 하면 새 action을 추가할 때마다 두 개의 파일을 만들어야 한다는 불편함이 있다
-* 한 파일에 action과 reducer를 작성!! -> Ducks 구조라고 부른다.
+* 한 파일에 action과 reducer를 작성!! -> **Ducks 구조**라고 부른다.
+    * 이 구조에서, Redux 관련 코드를 기능별로 하나의 파일에 나눠서 작성함
+    * 액션이름을 만들 때에는 const 를 사용하여 레퍼런스에 문자열을 담는다
+    * 참고로, 액션 이름이 INCREMENT로 동일하더라도, 앞에 도메인을 추가하는 방식 (another/INCREMENT) 으로 다른 모듈에서 동일한 액션 이름 가질 수 있다.
 
-## redux-actions의 createAction과 handleActions 사용하기 : `src/store/moduels/counter.js`
+## **redux-actions**의 createAction과 handleActions 사용하기
+앞의 counter 모듈 `src/store/modules/counter.js`의
+<pre><code>
+export const increment = () =&gt; ({ type: INCREMENT });
+export const decrement = () =&gt; ({ type: DECREMENT });
+</code></pre>
+를 **redux-actions**의 createAction 이라는 함수 사용해서
+<pre><code>
+export const increment = createAction(INCREMENT);
+export const decrement = createAction(DECREMENT);
+</code></pre>
+로 바꿔준다.
 
-## combineReducers로 리듀서 합치기
+* 그리고, counter 모듈 `src/store/modules/counter.js` 에서 리듀서 부분에는 switch 구문을 사용했었다.
+    * 이 때, switch 문은 block 을 나뉘어져 있는게 아니라 액션 타입에 따른 작업을 하지 못한다.
+    * 그 이유는, const 및 let의 스코프는 블록`{}` 으로 제한되어 있기 때문이다. (모든 case는 하나의 블록 안에 있음) -> 아래와 같은 const a 중복 선언 불가
+<pre><code>
+switch(value) {
+  case 0: 
+    const a = 1;
+    break;
+  case 1:
+    const a = 2; // ERROR!
+    break;
+  default:
+}
+</code></pre>
+
+
+* handleActions를 사용하여 아래와 같은 리듀서 코드를 ...
+<pre><code>
+export default function reducer(state = initialState, action) {
+  // 리듀서 함수에서는 액션의 타입에 따라 변화된 상태를 정의하여 반환합니다.
+  // state = initialState 이렇게 하면 initialState 가 기본 값으로 사용됩니다.
+  switch(action.type) {
+    case INCREMENT:
+      return { number: state.number + 1 };
+    case DECREMENT:
+      return { number: state.number - 1 };
+    default:
+      return state; // 아무 일도 일어나지 않으면 현재 상태를 그대로 반환합니다.
+  }
+}
+</code></pre>
+조금 더 깔끔한 모습인..
+<pre><code>
+// handleActions 의 첫번째 파라미터는 액션을 처리하는 함수들로 이뤄진 객체이고
+// 두번째 파라미터는 초기 상태입니다.
+export default handleActions({
+  [INCREMENT]: (state, action) => {
+    return { number: state.number + 1 };
+  },
+  // action 객체를 참조하지 않으니까 이렇게 생략을 할 수도 있겠죠?
+  // state 부분에서 비구조화 할당도 해주어서 코드를 더욱 간소화시켰습니다.
+  [DECREMENT]: ({ number }) => ({ number: number - 1 })
+}, initialState);
+</code></pre>
+위와 같은 모습으로 바꿔 줄 수 있다.
+
+## combineReducers로 리듀서 합치기 : `src/store/modules/index.js`
+* 여러 리듀서가 있을 때, redux의 함수 combineReducers를 이용하여 하나의 리듀서로 합쳐주 수 있다. -> 합쳐진 리듀서를 **루트 리듀서**라고 부른다.
+<pre><code>
+import { combineReducers } from 'redux';
+import counter from './counter';
+
+export default combineReducers({
+  counter // 리듀서나 늘어나면, 여기 부분에 추가하면 된다.
+});
+</code></pre>
+
 
 ## 'store 만드는 함수' 만들기 : `src/store/configure.js`
-* store를 만드는 함수 configure를 만들어서 내보내주겠..
+* store를 만드는 함수 configure를 만들어서 내보내주면 된다.
+<pre><code>
+import { createStore } from 'redux';
+import modules from './modules';
+
+const configure = () =&gt; {
+  // const store = createStore(modules);
+
+  // 크롬 개발도구 사용하기 위해서 아래 처럼 해주면 된다.
+  const devTools = window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__()
+  const store = createStore(modules, devTools);
+  return store;
+}
+
+export default configure;
+</code></pre>
 
 > 개발 편의 위해 redux-devtools라는 크롬 익스텐션 설치해보자~
+
+## 'store 만드는 함수' 만들기 : `src/store/index.js`
+<pre><code>
+import configure from './configure';
+export default configure();
+</code></pre>
 
 ## React 앱에 Redux 적용하기
 
