@@ -27,6 +27,11 @@ order by 동행_글_약속_시간; </br>
     * 산출물 : 요구명세서(REST API 이용, front-end에서 back-end로 던져줄 command 정의)
 
 
+# REST API Command
+### REST API cmd 보낼 부분?
+* 검색 btn 을 눌렸을 때 GET method 요청을 보낸다.
+    * 받는 건 어떻게?
+
 ### REST API Test
 * Postman 활용
     * https://rwd337.tistory.com/173
