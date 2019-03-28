@@ -26,3 +26,9 @@ order by 동행_글_약속_시간; </br>
 * REST API // REST API 학습 후 작성 예정
     * 산출물 : 요구명세서(REST API 이용, front-end에서 back-end로 던져줄 command 정의)
 
+
+### REST API Test
+* Postman 활용
+    * https://rwd337.tistory.com/173
+
+
