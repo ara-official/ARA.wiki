@@ -59,3 +59,4 @@
 > etc
 >> 1. [1__sms_design](https://github.com/ara-official/ARA/wiki/1__sms_design)
 >> 1. [1__SNS_login_적용_가이드](https://github.com/ara-official/ARA/wiki/1__SNS_login_적용_가이드)
+>> 1. [전개연산자 ...](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Operators/Spread_operator)
