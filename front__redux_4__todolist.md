@@ -1,5 +1,7 @@
 > 참고 : [https://velopert.com/3533](https://velopert.com/3533)
 
+** 해보고 있는 중**
+
 # todo list 구현
 * counter와 달리 액션 수가 더 많고, state의 구조도 조금 더 복잡
 * 필요한 action 들
