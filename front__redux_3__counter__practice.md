@@ -3,5 +3,5 @@
 * counter 는 component에 저장되는 state가 아니라, redux store에서 관리하는 state 이다.
 
 |PAGE A|PAGE B|
-|:-|:-|
+|:-:|:-:|
 |<img src="https://github.com/ara-official/ARA/blob/master/front-end/img/redux_practice_1.png?raw=true"/>|<img src="https://github.com/ara-official/ARA/blob/master/front-end/img/redux_practice_2.png?raw=true"/>
