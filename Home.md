@@ -50,6 +50,7 @@
 
 > Refactoring
 >> 1. [Summary](https://github.com/ara-official/ARA/wiki/Refactoring(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81))
+>> 2. [리팩토링 개론](https://github.com/ara-official/ARA/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B0%9C%EB%A1%A0)
 
 > test
 >> 1. [유닛 테스트에 대한 생각](https://blog.outsider.ne.kr/1275)
