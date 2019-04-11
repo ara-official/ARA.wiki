@@ -27,6 +27,7 @@
 >> 1. [RN 날씨 앱 만들기](https://www.inflearn.com/course/%eb%a6%ac%ec%95%a1%ed%8a%b8-%eb%84%a4%ec%9d%b4%ed%8b%b0%eb%b8%8c/)
 >> 1. [RN 날씨 앱 만들기 정리글](https://github.com/ara-official/ARA/wiki/front__RN_summary)
 >> 1. [React + REST API](https://www.andreasreiterer.at/connect-react-app-rest-api/)
+>>> 1. [axios - 2016년 자료라 참고만..](https://velopert.com/1552)
 
 >>> react
 >>> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
