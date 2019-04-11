@@ -1,5 +1,12 @@
 ### `import { Redirect } from 'react-router-dom';` 사용하여, `Enter` 키 눌렀을 때 `page 이동`하는 것 구현
+* 검색 화면 (iPhone XS)
+
+|PAGE A|PAGE B|PAGE B|PAGE B|
+|:-|:-|:-|:-|
+|<img src="https://github.com/ara-official/ARA/blob/master/front-end/img/run_on__iphone_xs/KakaoTalk_Photo_2019-04-12-02-16-26.jpeg?raw=true"/>|<img src="https://github.com/ara-official/ARA/blob/master/front-end/img/run_on__iphone_xs/KakaoTalk_Photo_2019-04-12-02-16-36.jpeg?raw=true"/> |<img src="https://github.com/ara-official/ARA/blob/master/front-end/img/run_on__iphone_xs/KakaoTalk_Photo_2019-04-12-02-16-42.jpeg?raw=true"/> |<img src="https://github.com/ara-official/ARA/blob/master/front-end/img/run_on__iphone_xs/KakaoTalk_Photo_2019-04-12-02-16-47.jpeg?raw=true"/> |
+
 * 그냥 code 붙여 놓았다. 설명 생략
+
 <pre><code>
 import React from 'react'
 import { connect } from 'react-redux';
