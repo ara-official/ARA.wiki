@@ -1,5 +1,5 @@
 # Contents of Wiki
-* `현재 보고 있는 부분 굵게 표시`
+* **`현재 보고 있는 부분 굵게 표시`**
 > [Home](https://github.com/ara-official/ARA/wiki)
 
 > project
