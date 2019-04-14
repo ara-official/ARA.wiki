@@ -29,6 +29,7 @@
 >> 1. [React + REST API](https://www.andreasreiterer.at/connect-react-app-rest-api/)
 >>> 1. [AJAX](https://namu.wiki/w/AJAX)
 >>> 1. [axios - 2016년 자료라 참고만..](https://velopert.com/1552)
+>>>> 1. [axios 써보기](https://github.com/ara-official/ARA/wiki/front__axios_summary/)
 
 >>> react
 >>> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
