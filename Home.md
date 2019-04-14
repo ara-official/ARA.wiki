@@ -19,7 +19,7 @@
 >> 1. [REST 결함](https://github.com/ara-official/ARA/wiki/REST_API__1_4__Defect)
 >> 1. [REST 보안 - 아직 미작성](https://github.com/ara-official/ARA/wiki/REST_API__1_5__security)
 
-> [front-end](https://github.com/ara-official/ARA/wiki/front__directory_layout)
+> [front-end (dir layout)](https://github.com/ara-official/ARA/wiki/front__directory_layout)
 >> 1. [참고1 airbnb](https://www.airbnb.co.kr/)
 >> 1. [검색 filter](https://github.com/ara-official/ARA/wiki/front__filter_list_up)
 >> 1. [1차 스터디 목표](https://github.com/ara-official/ARA/wiki/Front__first_goal__2_weeks)
@@ -30,6 +30,7 @@
 >>> 1. [AJAX](https://namu.wiki/w/AJAX)
 >>> 1. [axios - 2016년 자료라 참고만..](https://velopert.com/1552)
 >>>> 1. [axios 써보기](https://github.com/ara-official/ARA/wiki/front__axios_summary/)
+>>>> 1. [REQ|RES (Test your front-end against a real API)](https://reqres.in/)
 
 >>> react
 >>> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
