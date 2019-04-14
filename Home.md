@@ -19,7 +19,7 @@
 >> 1. [REST 결함](https://github.com/ara-official/ARA/wiki/REST_API__1_4__Defect)
 >> 1. [REST 보안 - 아직 미작성](https://github.com/ara-official/ARA/wiki/REST_API__1_5__security)
 
-> front-end
+> [front-end](https://github.com/ara-official/ARA/wiki/front__directory_layout)
 >> 1. [참고1 airbnb](https://www.airbnb.co.kr/)
 >> 1. [검색 filter](https://github.com/ara-official/ARA/wiki/front__filter_list_up)
 >> 1. [1차 스터디 목표](https://github.com/ara-official/ARA/wiki/Front__first_goal__2_weeks)
