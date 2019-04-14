@@ -32,7 +32,7 @@
 >>>> 1. [axios 써보기](https://github.com/ara-official/ARA/wiki/front__axios_summary/)
 >>>> 1. [REQ|RES (Test your front-end against a real API)](https://reqres.in/)
 
->>> react
+>>> [react (life cycle)](https://github.com/ara-official/ARA/wiki/front__react_lifecycle)
 >>> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
 >>> 1. [react.js 기본 2](https://github.com/MinSikSon/ARA/wiki/1_3__react_기본_2)
 >>> 1. [react.js 기본 3 - JSX, const, let, var, static](https://github.com/MinSikSon/ARA/wiki/1_4__React_기본_3__JSX)
