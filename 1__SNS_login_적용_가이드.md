@@ -1,8 +1,11 @@
-<img src="https://developers.naver.com/inc/devcenter/images/cont/img_intro_naveridlogin03.png" width="25%"/>
-
-* 네이버 로그인 연동 (https://developers.naver.com/products/login/userguide/)
+### [인스타그램 API – ACCESS TOKEN 발급받기](https://studio-jt.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8-api-access-token-%EB%B0%9C%EA%B8%89%EB%B0%9B%EA%B8%B0/)
 
 
-<img src="https://scontent-icn1-1.xx.fbcdn.net/v/t39.2365-6/16180612_1841281782762374_3974639628517900288_n.png?_nc_cat=110&_nc_ht=scontent-icn1-1.xx&oh=3ebc9b9b3181befc5cbdf08c0f3bf74f&oe=5D285185" width="25%"/>
+### [네이버 로그인 연동](https://developers.naver.com/products/login/userguide/)
 
-* facebook 로그인 연동 (https://developers.facebook.com/docs/facebook-login/overview?locale=ko_KR)
+* <img src="https://developers.naver.com/inc/devcenter/images/cont/img_intro_naveridlogin03.png" width="25%"/>
+
+
+### [facebook 로그인 연동](https://developers.facebook.com/docs/facebook-login/overview?locale=ko_KR)
+
+* <img src="https://scontent-icn1-1.xx.fbcdn.net/v/t39.2365-6/16180612_1841281782762374_3974639628517900288_n.png?_nc_cat=110&_nc_ht=scontent-icn1-1.xx&oh=3ebc9b9b3181befc5cbdf08c0f3bf74f&oe=5D285185" width="25%"/>
