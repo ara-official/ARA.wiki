@@ -32,7 +32,7 @@
 >>> 1. [axios - 2016년 자료라 참고만..](https://velopert.com/1552)
 >>>> 1. [axios 써보기](https://github.com/ara-official/ARA/wiki/front__axios_summary/)
 >>>> 1. **[REQ|RES (Test your front-end against a real API)](https://reqres.in/)**
->> 8. [1__SNS_login_적용_가이드](https://github.com/ara-official/ARA/wiki/1__SNS_login_적용_가이드)
+>> 8. **[SNS Login 적용 가이드](https://github.com/ara-official/ARA/wiki/1__SNS_login_적용_가이드)**
 
 >> **[react (life cycle)](https://github.com/ara-official/ARA/wiki/front__react_lifecycle)**
 >> 1. [react.js 기본](https://github.com/MinSikSon/ARA/wiki/1_2__react_기본)
