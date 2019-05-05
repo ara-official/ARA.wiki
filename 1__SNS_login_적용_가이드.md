@@ -1,3 +1,6 @@
+### google & facebook login
+* [React JS: Login with Facebook and Google Social OAuth Login using RESTful](https://www.youtube.com/watch?v=Ins-7Ze29IQ)
+
 ### [인스타그램 API – ACCESS TOKEN 발급받기](https://studio-jt.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8-api-access-token-%EB%B0%9C%EA%B8%89%EB%B0%9B%EA%B8%B0/)
 * Instagram 같은 경우에는, `홈페이지 주소`가 있어야 ACCESS TOKEN 발급 가능하다
 
