@@ -1,3 +1,6 @@
+### 주의 사항 
+승인된 도메인 : 나와 내 사용자를 보호하기 위해 Google에서는 OAuth로 인증하여 승인된 도메인을 사용하는 애플리케이션만 허용합니다. 애플리케이션의 링크가 승인된 도메인에서 호스팅되어야 합니다. 자세히 알아보기
+
 ### google & facebook login
 * [React JS: Login with Facebook and Google Social OAuth Login using RESTful](https://www.youtube.com/watch?v=Ins-7Ze29IQ)
 
