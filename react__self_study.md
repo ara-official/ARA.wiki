@@ -12,5 +12,6 @@
     * ex. 최상위 html 요소에는 컴포넌트 이름과 동일한 이름으로 클래스명을 지어라. 하단에서는 소문자로 또는 불필요 한 경우에는 아예 생략
 
 * Sass 사용하기
-
+> [velopert Sass post](https://velopert.com/1712)
+> [Sass 가이드라인 - 한글](https://sass-guidelin.es/ko/)
 
