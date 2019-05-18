@@ -121,6 +121,7 @@ if(1){
 
 * 기타 false로 간주되는 데이터 형
     * 다음은 false와 0 외에 false로 간주되는 데이터형의 리스트다. if문의 조건으로 !(부정) 연산자를 사용했기 때문에 각 조건문의 첫번째 블록이 실행되는 것은 주어진 값이 false이기 때문이다.
+    * ***아래 예시는 모두 출력 됨***
 
 <pre><code>
 if(!''){
@@ -140,5 +141,47 @@ if(!NaN){
     alert('NaN');
 }
 </code></pre>
+
+# ***반복문***
+* 반복문의 문법은 몇가지가 있다. 각각의 구문은 서로 대체 가능하기 때문에 상황과 취향에 따라서 선택해서 사용하면 된다.
+* ***그냥, 우리가 아는 반복문이랑 형식 동일함***
+
+* while
+<pre><code>
+var i = 0;
+while(i < 10){
+    document.write('coding everybody '+(i*2)+'&lt;br />');
+    i++;
+}
+</code></pre>
+
+* for
+<pre><code>
+for(var i = 0; i < 10; i++){
+    document.write('coding everybody'+i+'&lt;br />');
+}
+</code></pre>
+
+* break
+<pre><code>
+for(var i = 0; i < 10; i++){
+    if(i === 5) {
+        break;
+    }
+    document.write('coding everybody'+i+'&lt;br />');
+}
+</code></pre>
+
+* continue
+<pre><code>
+for(var i = 0; i < 10; i++){
+    if(i === 5) {
+        continue;
+    }
+    document.write('coding everybody'+i+'<br />');
+}
+</code></pre>
+
+
 
 ### 아마 javascript + jQuery
