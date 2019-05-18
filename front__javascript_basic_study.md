@@ -215,4 +215,103 @@ var numbering = function (){
 numbering();
 </code></pre>
 
-### 아마 javascript + jQuery
+
+# 배열
+* 배열 생성
+    * 대괄호([])는 배열을 만드는 기호다. 대괄호 안에 데이터를 콤마(,)로 구분해서 나열하면 배열이 된다.
+    * 각각의 데이터를 원소(Element)이라고 부른다
+    * 배열에 담겨있는 값을 가져올 때는 대괄호 안에 숫자를 넣는다. 이 숫자를 색인(index)라고 부르고 0부터 시작한다. 즉 첫번째 원소(egoing)를 가져오려면 대괄호 안에 0을 넣어주어야 한다는 것이다. 두번째는 1, 세번째는 2를 입력한다. 이 값을 이용해서 배열에 저정된 값을 가져올 수 있다.
+
+<pre><code>
+var member = ['egoing', 'k8805', 'sorialgi']
+alert(member[0]);
+alert(member[1]);
+alert(member[2]);
+</pre></code>
+
+* 배열의 진가는 반복문과 결합했을 때 나타난다. 반복문으로 리스트에 담긴 정보를 하나씩 꺼내서 처리 할 수 있기 때문이다. 다음 예제를 보자
+
+<pre><code>
+function get_members(){
+    return ['egoing', 'k8805', 'sorialgi'];
+}
+var members = get_members();
+// members.length는 배열에 담긴 값의 숫자를 알려준다. 
+for(var i = 0; i < members.length; i++){
+    // members[i].toUpperCase()는 members[i]에 담긴 문자를 대문자로 변환해준다.
+    document.write(members[i].toUpperCase());   
+    document.write('<br />');
+}
+</pre></code>
+
+### 배열의 조작
+* 추가
+<pre><code>
+var li = ['a', 'b', 'c', 'd', 'e'];
+li.push('f');
+alert(li);
+</pre></code>
+
+* 복수개의 원소를 배열에 추가
+<pre><code>
+var li = ['a', 'b', 'c', 'd', 'e'];
+li = li.concat(['f', 'g']);
+alert(li);
+</pre></code>
+
+* 배열의 시작점에 원소 추가
+<pre><code>
+var li = ['a', 'b', 'c', 'd', 'e'];
+li.unshift('z');
+alert(li);
+</code></pre>
+
+* 특정 인덱스에 원소 추가
+    * 만약 두번째 인덱스 뒤에 대문자 B를 넣고 싶다면 아래와 같이한다. splice는 첫번째 인자에 해당하는 원소부터 두번째 인자에 해당하는 원소의 숫자만큼의 값을 배열로부터 제거한 후에 리턴한다. 그리고 세번째 인자부터 전달된 인자들을 첫번째 인자의 원소 뒤에 추가한다.
+
+<pre><code>
+var li = ['a', 'b', 'c', 'd', 'e'];
+li.splice(2, 0, 'B');
+alert(li);
+</code></pre>
+
+* 첫 번째 원소 제거
+<pre><code>
+var li = ['a', 'b', 'c', 'd', 'e'];
+li.shift();
+alert(li);
+</code></pre>
+
+* 마지막 원소 제거
+<pre><code>
+var li = ['a', 'b', 'c', 'd', 'e'];
+li.pop();
+alert(li);
+</code></pre>
+
+* 정렬
+<pre><code>
+var li = ['c', 'e', 'a', 'b', 'd'];
+li.sort();
+alert(li);
+</code></pre>
+
+<pre><code>
+var li = ['c', 'e', 'a', 'b', 'd'];
+li.reverse();
+alert(li);
+</code></pre>
+
+
+# 객체
+* 만약 인덱스로 문자를 사용하고 싶다면 객체(dictionary)를 사용해야 한다
+* 다른 언어에서는 연관배열(associative array) 또는 맵( map), 딕셔너리(Dictionary)라는 데이터 타입이 객체에 해당
+
+* 객체 생성
+<pre><code>
+var grades = {'egoing': 10, 'k8805': 6, 'sorialgi': 80};
+</code></pre>
+
+* 객체 만드는 방법 몇 가지
+
+[여기부터 이어서 보자~~](https://opentutorials.org/course/743/6491)
