@@ -182,6 +182,37 @@ for(var i = 0; i < 10; i++){
 }
 </code></pre>
 
+# 함수
+* 함수(function)란 하나의 로직을 재실행 할 수 있도록 하는 것으로 코드의 재사용성을 높여준다.
 
+* 함수의 형식
+<pre><code>
+function 함수명( [인자...[,인자]] ){
+   코드
+   return 반환값
+}
+</code></pre>
+
+* 인자
+<pre><code>
+function get_argument(arg){
+    return arg;
+}
+ 
+alert(get_argument(1));
+alert(get_argument(2));
+</code></pre>
+
+### 함수를 정의 하는 다른 방법
+<pre><code>
+var numbering = function (){
+    i = 0;
+    while(i < 10){
+        document.write(i);
+        i += 1;
+    }   
+}
+numbering();
+</code></pre>
 
 ### 아마 javascript + jQuery
