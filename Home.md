@@ -16,7 +16,7 @@
 
 ## honey Han
 > 스터디 목표 : 
-* [HTML 기본] (https://github.com/ara-official/ARA/wiki/HTML-%EA%B8%B0%EB%B3%B8)
+* [HTML 기본](https://github.com/ara-official/ARA/wiki/HTML-%EA%B8%B0%EB%B3%B8)
 * [CSS 기본] TODO
 * [JavaScript 기본] TODO
 * [JavaScript 응용] TODO
