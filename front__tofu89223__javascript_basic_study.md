@@ -1,4 +1,4 @@
-> 학습 순서 : [자바스크립트 기본](https://opentutorials.org/course/743/6582) -> [웹브라우저 자바스크립트](https://opentutorials.org/course/1375)
+> 학습 순서 : [***자바스크립트 기본***](https://opentutorials.org/course/743/6582) -> [웹브라우저 자바스크립트](https://opentutorials.org/course/1375)
 >> 강의 수준 : 프로그래밍을 처음 시작하는 분들의 눈높이에 맞게 만들어진 강의입니다. 이미 프로그래밍에 익숙한 분의 입장에서는 설명이 조금 장황할 수 있습니다.
 
 # 자스 기본
