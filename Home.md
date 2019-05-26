@@ -8,7 +8,8 @@
 
 ## honey Han
 > 스터디 목표 : 
-* [추가 ㄲ]()
+* [HTML 기본] TODO
+* [CSS 기본] TODO
 
 ## SMS
 > 스터디 목표 : 자스 기본 학습, React 복습, Node.js 학습
