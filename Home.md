@@ -12,4 +12,4 @@
 
 ## SMS
 > 스터디 목표 : 자스 기본 학습, React 복습, Node.js 학습
-* [자스 기본](https://github.com/ara-official/ARA/wiki/front__javascript_basic_study)
+* [자스 기본](https://github.com/ara-official/ARA/wiki/front__tofu89223__javascript_basic_study)
