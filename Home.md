@@ -3,10 +3,13 @@
 # ARA 팀원의 Study 기록입니다.
 
 ## 재훈
-[추가 ㄲ]()
+> 스터디 목표 : 
+* [추가 ㄲ]()
 
 ## 영한
-[추가 ㄲ]()
+> 스터디 목표 : 
+* [추가 ㄲ]()
 
 ## 민식
-[자스 기본](https://github.com/ara-official/ARA/wiki/front__javascript_basic_study)
+> 스터디 목표 : 자스 기본 학습, React 복습, Node.js 학습
+* [자스 기본](https://github.com/ara-official/ARA/wiki/front__javascript_basic_study)
