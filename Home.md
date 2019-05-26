@@ -1,6 +1,11 @@
 > [Home old](https://github.com/ara-official/ARA/wiki/Home__old)
 
 # ARA 팀원의 Study 기록입니다.
+* 2주 동안, wiki 에 각자 스터디한 내용을 정리합니다.
+* 이후, ***얼마 동안 스터디를 해야*** 해커톤을 진행할 수 있을지 감을 잡고
+* 자체 해커톤 ㄲ
+* 외부 해커톤 ㄲ
+
 
 ## J hoon
 > 스터디 목표 : 
