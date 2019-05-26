@@ -352,6 +352,7 @@ grades.show();
 
 
 # UI와 API 그리고 문서보는 법
+* Interface 란?
 <pre><code>
 +-------------------------------------+
 | User
@@ -372,4 +373,10 @@ grades.show();
 +-------------------------------------+
 </code></pre>
 
+* Reference & Tutorial
+    * Reference? : 프로그래밍 언어를 위한 ***사전***
+        * ex) 자스 자체의 API
+        * ex) 각 브라우저에서 제공하는 자체 API
+    * Tutorial : 안내서
+        * ex) 생활 코딩 자스 강의
 
