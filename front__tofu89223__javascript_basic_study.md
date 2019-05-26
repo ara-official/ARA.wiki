@@ -382,6 +382,7 @@ grades.show();
 
 
 # 정규표현식 (Regular Expression)
+> 자세한건 그냥 [생코 정규표현식](https://opentutorials.org/course/743/6580) 참고
 * 정규표현식(regular expression)은 문자열에서 특정한 문자를 찾아내는 도구
     * 이 도구를 이용하면 수십줄이 필요한 작업을 한줄로 끝낼 수 있다. 
     * 정규표현식은 하나의 언어라고 할 수 있다.
