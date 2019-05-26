@@ -380,3 +380,24 @@ grades.show();
     * Tutorial : 안내서
         * ex) 생활 코딩 자스 강의
 
+
+# 정규표현식 (Regular Expression)
+* 정규표현식(regular expression)은 문자열에서 특정한 문자를 찾아내는 도구
+    * 이 도구를 이용하면 수십줄이 필요한 작업을 한줄로 끝낼 수 있다. 
+    * 정규표현식은 하나의 언어라고 할 수 있다.
+* 정규표현식 생성 : 정규표현식은 두가지 단계로 이루어진다. 
+    * 하나는 컴파일(compile) 
+    * 다른 하나는 실행(execution)이다.
+* 컴파일 : 검출하고자 하는 패턴을 만드는 일이다.
+    * 객체를 만드는 방법은 두가지가 있다. a라는 텍스트를 찾아내는 정규표현식을 만들어보자.
+        * 정규표현식 리터럴 : <pre><code>var pattern = /a/</code></pre>
+        * 정규표현식 객체 생성자 : <pre><code>var pattern = new RegExp('a');</code></pre>
+    * RegExp.exec()
+        * <pre><code>console.log(pattern.exec('abcdef')); // ["a"]</code></pre>
+            * 실행결과는 문자열 a를 값으로 하는 배열을 리턴
+        * <pre><code>console.log(pattern.exec('bcdefg')); // null</code></pre>
+            * 인자 'bcdef'에는 a가 없기 때문에 null을 리턴
+    * RegExp.test()
+        * test는 인자 안에 패턴에 해당되는 문자열이 있으면 true, 없으면 false를 리턴
+        * <pre><code>console.log(pattern.test('abcdef')); // true/code></pre>
+        * <pre><code>console.log(pattern.test('bcdefg')); // false/code></pre>
