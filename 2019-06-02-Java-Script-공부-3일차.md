@@ -1,11 +1,11 @@
 
 # HTML 링크 걸기 방법
-<code>
+<text>
 <a href="이동하는 파일 명"> 링크명 </a>
-</code>
+</text>
 
 ## 예시
-<code>
+<text>
 <html>
 <head>
 <title Home page</title>
@@ -28,7 +28,8 @@ Happy coding!!
 </article>
 </body>
 </html>
-</code>
+</text>
+
 # CSS란??
 Cascading style sheet 의 약어로 스타일을 내기 위한 언어이다.
 
@@ -36,8 +37,8 @@ HTML이란 언어를 디자인 하기 위한 용도이다.(HTML안에서도 글�
 Html 코드 안에 <style></style> 의 태그를 통해 스타일을 넣을 수 있다.
 
 ## Ex) h1 태그의 색을 빨간색
-<code>
+<text>
 <style>
 	h1 {color:red} //h1이라는 태그를 가진 컬러를 붉은 색으로 둔다.
 </style>
-</code>
+</text>
