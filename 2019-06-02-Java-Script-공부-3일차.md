@@ -5,28 +5,28 @@
 
 
 ## 예시
-`<html>`
-`<head>`
-`<title Home page</title>`
-`<meta charset="utf-8'>`
-`</head>`
-`<body>`
-`<header>`
-`<h1><a href=" index . html">Web Application</a></h1>`
-`</header>`
-`<nav>`
-`<ol>`
-`<li><a href="1. html">html</a></li>`
-`<li><a href="2. html">css</a></li>`
-`<li><a href="3. html">javascript</a></li>`
-`</ol>`
-`</nav>`
-`<article>`
-`<h2>Welcome</h2>`
-`Happy coding!!`
-`</article>`
-`</body>`
-`</html>`
+`<html>`<br>
+`<head>`<br>
+`<title Home page</title>`<br>
+`<meta charset="utf-8'>`<br>
+`</head>`<br>
+`<body>`<br>
+`<header>`<br>
+`<h1><a href=" index . html">Web Application</a></h1>`<br>
+`</header>`<br>
+`<nav>`<br>
+`<ol>`<br>
+`<li><a href="1. html">html</a></li>`<br>
+`<li><a href="2. html">css</a></li>`<br>
+`<li><a href="3. html">javascript</a></li>`<br>
+`</ol>`<br>
+`</nav>`<br>
+`<article>`<br>
+`<h2>Welcome</h2>`<br>
+`Happy coding!!`<br>
+`</article>`<br>
+`</body>`<br>
+`</html>`<br>
 
 # CSS란??
 Cascading style sheet 의 약어로 스타일을 내기 위한 언어이다.
