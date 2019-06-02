@@ -1,34 +1,32 @@
 
 # HTML 링크 걸기 방법
-<text>
-<a href="이동하는 파일 명"> 링크명 </a>
-</text>
+
+`<a href="이동하는 파일 명"> 링크명 </a>`
+
 
 ## 예시
-<text>
-<html>
-<head>
-<title Home page</title>
-<meta charset="utf-8'>
-</head>
-<body>
-<header>
-<h1><a href=" index . html">Web Application</a></h1>
-</header>
-<nav>
-<ol>
-<li><a href="1. html">html</a></li>
-<li><a href="2. html">css</a></li>
-<li><a href="3. html">javascript</a></li>
-</ol>
-</nav>
-<article>
-<h2>Welcome</h2>
-Happy coding!!
-</article>
-</body>
-</html>
-</text>
+`<html>`
+`<head>`
+`<title Home page</title>`
+`<meta charset="utf-8'>`
+`</head>`
+`<body>`
+`<header>`
+`<h1><a href=" index . html">Web Application</a></h1>`
+`</header>`
+`<nav>`
+`<ol>`
+`<li><a href="1. html">html</a></li>`
+`<li><a href="2. html">css</a></li>`
+`<li><a href="3. html">javascript</a></li>`
+`</ol>`
+`</nav>`
+`<article>`
+`<h2>Welcome</h2>`
+`Happy coding!!`
+`</article>`
+`</body>`
+`</html>`
 
 # CSS란??
 Cascading style sheet 의 약어로 스타일을 내기 위한 언어이다.
@@ -37,8 +35,6 @@ HTML이란 언어를 디자인 하기 위한 용도이다.(HTML안에서도 글�
 Html 코드 안에 <style></style> 의 태그를 통해 스타일을 넣을 수 있다.
 
 ## Ex) h1 태그의 색을 빨간색
-<text>
-<style>
-	h1 {color:red} //h1이라는 태그를 가진 컬러를 붉은 색으로 둔다.
-</style>
-</text>
+`<style>`
+	`h1 {color:red} //h1이라는 태그를 가진 컬러를 붉은 색으로 둔다.`
+`</style>`
