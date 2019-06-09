@@ -39,6 +39,17 @@
         * `npx serve` : 한 번만 웹 서버 실행
         * `npx serve -s build` : build 디렉토리를 root 로 하여 웹 서버 실행
 
-### react 의 기능? 역할?을 한 마디로 정의한다면..?
+### [react 의 기능? 역할?을 한 마디로 정의한다면..?](https://youtu.be/QG4RxNHz-bc)
 * code 를 Component(TAG) 단위로 묶어 표현을 함으로써, 기존 code 의 가독성을 높인다.
+
+
+### [HTML code 를 React 로 만들어보기](https://youtu.be/wzii1e_QWgc)
+* JavaScript 최신 Spec을 보면, class 내의 함수는 앞에 붙는 function을 생략한다.
+* React code 는 `유사 Javascript` 이다.
+    * JavaScript 와 거의 유사
+    * 기존 JavaScript 에서는 TAG 문법? 이 귀찮&까다롭기 때문에 FB 에서 JSX 라는 문법을 만들었다. -> JSX를 JavaScript로 Converting 해줌.
+
+
+
+
 
