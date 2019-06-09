@@ -13,6 +13,9 @@
 [2019-05-28 2일차 공부](https://github.com/ara-official/ARA/wiki/2019-05-26-Java-Script-%EA%B3%B5%EB%B6%80-2%EC%9D%BC%EC%B0%A8)
 <br>
 [2019-06-02 3일차 공부](https://github.com/ara-official/ARA/wiki/2019-06-02-Java-Script-%EA%B3%B5%EB%B6%80-3%EC%9D%BC%EC%B0%A8)
+<br>
+[2019-06-09 4일차 공부](https://github.com/ara-official/ARA/wiki/2019-06-09-Java-Script-%EA%B3%B5%EB%B6%80-4%EC%9D%BC%EC%B0%A8)
+<br>
 > 스터디 목표 : 
 * HTML 정리
 * CSS  정리
