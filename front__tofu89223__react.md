@@ -15,7 +15,7 @@
     * re-usable
     * maintanance
 
-* 3 Simple Step Study
+### 3 Simple Step Study
     * CODING -> RUN -> DEPLOY
 
 * CODING
@@ -27,4 +27,14 @@
 
 * DEPLOY
     * Chrome 주소창 좌측에 새로고침 버튼 우클릭 하면 여러 새로 고침 종류 보임
+        * 웹 프로그램 실행 용량 확인 가능
     * `$ npm run build`
+        * build 디렉토리 생성 됨
+        * 이미 가지고 있는 inde.html 의 공백 처럼, 불필요하게 용량을 차지하는 정보 없애줌
+        * src 에서 작업한 여러 작업들도, create-react-app 이 알아서 용량을 줄인다던지, 보안적으로 좋지 않은 부분을 없애 준다.
+        * 실제 서비스 할 때는, build 안에 있는 파일을 쓰면 된다.
+        * web server 최상위(root)에는 build 폴더를 위치시키면 된다.
+    * `npm install -g serve`
+        * serve : npm 으로 설치할 수 있는 간단한 웹서버
+        * `npx serve` : 한 번만 실행시킨 웹 서버 실행
+        * `npx serve -s build` : build 디렉토리를 root 로 하여 일회용 웹 서버 실행
