@@ -50,10 +50,11 @@
     * 기존 JavaScript 에서는 TAG 문법? 이 귀찮&까다롭기 때문에 FB 에서 JSX 라는 문법을 만들었다. -> JSX를 JavaScript로 Converting 해줌.
 
 
-### Component 조금 더 활용
+### [Component 조금 더 다양하게 활용토록 해주는.. - props](https://youtu.be/pPCC2JWbPgk)
 * 단순한 Component는 동일한 결과만 보여준다.
     * 속성을 받아서 좀 더 다양한 결과를 보여줘 보자. -> props!!
     * JavaScript 의 Attribute 가 React 의 Props 와 동일함 (JavaScript 와의 충돌을 피하기 위해 이름이 다른 듯)
 
-
+### [React 컴포넌트 쉽게 탐색할 수 있도록 돕는 도구](https://youtu.be/FWVnIe_9-1w)
+* 작성 예정
 
