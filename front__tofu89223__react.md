@@ -36,5 +36,5 @@
         * web server 최상위(root)에는 build 폴더를 위치시키면 된다.
     * `npm install -g serve`
         * serve : npm 으로 설치할 수 있는 간단한 웹서버
-        * `npx serve` : 한 번만 실행시킨 웹 서버 실행
-        * `npx serve -s build` : build 디렉토리를 root 로 하여 일회용 웹 서버 실행
+        * `npx serve` : 한 번만 웹 서버 실행
+        * `npx serve -s build` : build 디렉토리를 root 로 하여 웹 서버 실행
