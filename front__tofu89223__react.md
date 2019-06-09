@@ -38,3 +38,7 @@
         * serve : npm 으로 설치할 수 있는 간단한 웹서버
         * `npx serve` : 한 번만 웹 서버 실행
         * `npx serve -s build` : build 디렉토리를 root 로 하여 웹 서버 실행
+
+### react 의 기능? 역할?을 한 마디로 정의한다면..?
+* code 를 Component(TAG) 단위로 묶어 표현을 함으로써, 기존 code 의 가독성을 높인다.
+
