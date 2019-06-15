@@ -3,9 +3,13 @@
 * 선행 학습 : javascript, react, web crawling, chrome extension, 
 * 동작 환경 : Chrome
 
+* 기타 idea
 > 유튜브 수익 추정 프로그램
 
 2. 어플 이름
 * 필터
 * 거름망
 
+3. 사용 tool
+* [react chrome extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/related?hl=ko) 
+* [react 로 chrome extension 개발하기](https://www.letmecompile.com/chrome-extension-with-react/)
