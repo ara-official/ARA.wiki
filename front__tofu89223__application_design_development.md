@@ -3,6 +3,9 @@
 * 선행 학습 : javascript, react, web crawling, chrome extension, 
 * 동작 환경 : Chrome
 
+> 유튜브 수익 추정 프로그램
+
 2. 어플 이름
 * 필터
 * 거름망
+
