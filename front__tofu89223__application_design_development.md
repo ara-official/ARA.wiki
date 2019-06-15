@@ -1,0 +1,8 @@
+1. 목표
+* 웹 페이지 상, 특정 text 를 내가 원하는 text 로 `변환`하거나 text를 `강조(highlighting)` 하는 기능 구현
+* 선행 학습 : javascript, react, web crawling, chrome extension, 
+* 동작 환경 : Chrome
+
+2. 어플 이름
+* 필터
+* 거름망
