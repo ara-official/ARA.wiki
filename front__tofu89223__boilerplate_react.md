@@ -14,9 +14,13 @@
 ### 2. boiler plate? : Quick setup for new performance oriented, offline–first React.js applications
 
 ### react boiler plate 시작
-* [샘플 프로젝트 사용](https://github.com/jhen0409/react-chrome-extension-boilerplate)
+* [샘플 프로젝트 github - Webpack3, React 15, page context에 script inject 불가](https://github.com/jhen0409/react-chrome-extension-boilerplate)
+* [샘플 프로젝트 github - Webpack4, React 16 으로 업데이트 됨, page context에 script inject 지원토록 개발환경 변경된 버전](https://github.com/yjiq150/react-chrome-extension-boilerplate)
+
 * 각 스크립트들이 잘 동작토록 미리 설정된 보일러 플레이트 프로젝트 사용할 예정
     * 크롬 익스텐션에서 사용하는 세부 API 및 manifest 는 `구글 문서` 나 기타 `sample project` 참고 해야 함.
+
+
 
 # 스크립트의 컨텍스트
 * 크롬 익스텐션과 그와 관련된 스크립트가 실행되는 컨텍스트에 따라서 page, background, content, injected script 4가지로 구분을 할 수 있다.
