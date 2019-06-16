@@ -32,9 +32,31 @@
     * 기존 프로그램 사용 시간 vs. 프로그래밍 개선 후 사용하는데 소요되는 시간
     * `시간` vs. `경제성`
 ### 4. [크롬 확장 프로그램 작성](https://youtu.be/my0OYwpscZY)
-> 생코 유튭 영상은 옛날 거(2016년?)라서, 아래 링크를 따라 해보는게 더 좋을 듯 하다.
-* 검색창에 `google chrome extension getting started` 를 검색
-    * [크롬 확장 시작해보기](https://developer.chrome.com/extensions/getstarted)
+> ***생코 유튭 영상은 옛날 거(2016년?)라서, 아래 링크를 따라 해보는게 더 좋을 듯 하다.***
+
+### 5. [크롬 확장 시작해보기](https://developer.chrome.com/extensions/getstarted)
+> 검색창에 `google chrome extension getting started` 를 검색
+
+1. 작업 폴더 생성
+    * `$ mkdir sms-chrome-extension-sample`
+    * `$ cd sms-chrome-extension-sample`
+2. manifest.json 파일 작성
+    * `$ touch manifest.json`   
+    * 위 [크롬 확장 시작해보기](https://developer.chrome.com/extensions/getstarted) 에서 manifest 설정 긁어와서 `manifest.json` 에 복사
+<pre><code>
+  {
+    "name": "Getting Started Example",
+    "version": "1.0",
+    "description": "Build an Extension!",
+    "manifest_version": 2
+  }
+</code></pre>
+
+3. `구글 크롬 상단의 ... 클릭 -> 도구 더보기 -> 확장 프로그램`
+    * `압축해제된 확장 프로그램을 로드합니다.` 라는 버튼 클릭
+    * `sms-chrome-extension-sample` 폴더 선택
+4. 
+
 
 * [thenounproject](https://thenounproject.com/)
     * icon 제공 사이트
