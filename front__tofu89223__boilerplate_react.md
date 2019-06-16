@@ -4,13 +4,15 @@
 
 > [react boilerplate official](https://www.reactboilerplate.com/)
 
+# 크롬 익스텐션 개발에 앞서서 따라해볼 강좌
+* [웹페이지에서 공부한 단어의 수를 세기 (크롬 확장 기능 만들기) - 생활코딩](https://opentutorials.org/module/2503/14051)
+
 # 크롬 익스텐션 개발 = `리액트 + 보일러플레이트` 활용
 ### 1. chrome extension?
 * 크롬 익스텐션은 모두 자스로 되어 있다.
 * 개발이 어렵진 않지만, 구글에서 익스텐션을 통한 보안 이슈 생기는 것 막기 위해 익스텐션의 자스가 실행되는 컨텍스트(context)를 세분화 시켜두었다. 
     * 때문에, 세분화된 컨텍스트가 각각 어떤 작업을 수행하는지 좀 잘 알아야 할 듯하다. 
         * ex) 스크립트 컨텍스트 간 통신 방법
-* [`기본 소개 - 생활코딩`](https://opentutorials.org/course/2473/14086)
 
 ### 2. boiler plate? : Quick setup for new performance oriented, offline–first React.js applications
 
