@@ -10,6 +10,7 @@
 * 개발이 어렵진 않지만, 구글에서 익스텐션을 통한 보안 이슈 생기는 것 막기 위해 익스텐션의 자스가 실행되는 컨텍스트(context)를 세분화 시켜두었다. 
     * 때문에, 세분화된 컨텍스트가 각각 어떤 작업을 수행하는지 좀 잘 알아야 할 듯하다. 
         * ex) 스크립트 컨텍스트 간 통신 방법
+* [`기본 소개 - 생활코딩`](https://opentutorials.org/course/2473/14086)
 
 ### 2. boiler plate? : Quick setup for new performance oriented, offline–first React.js applications
 
