@@ -10,6 +10,11 @@
 ### 1. 내가 필요한 간단한 프로그램을 만들어 보자
 ### 2. 글자수 counting
 * 강의 보며 똑같은 프로그램 따라 만들어 보자
+* `document.querySelector('body').remove();`
+    * body tag 제거!!
+    * console 창 켜서 수행 해보자
+* body tag 에 있는 모든 text 를 가져와서 `document.querySelector('body').innerText`, 그 결과를 bodyText 라는 변수에 담는다.
+
 ### 3.
 ### 4.
 
