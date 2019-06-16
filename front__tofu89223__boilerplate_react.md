@@ -32,8 +32,12 @@
     * 기존 프로그램 사용 시간 vs. 프로그래밍 개선 후 사용하는데 소요되는 시간
     * `시간` vs. `경제성`
 ### 4. [크롬 확장 프로그램 작성](https://youtu.be/my0OYwpscZY)
-* 
+> 생코 유튭 영상은 옛날 거(2016년?)라서, 아래 링크를 따라 해보는게 더 좋을 듯 하다.
+* 검색창에 `google chrome extension getting started` 를 검색
+    * [크롬 확장 시작해보기](https://developer.chrome.com/extensions/getstarted)
 
+* [thenounproject](https://thenounproject.com/)
+    * icon 제공 사이트
 
 
 # 크롬 익스텐션 개발 = `리액트 + 보일러플레이트` 활용
