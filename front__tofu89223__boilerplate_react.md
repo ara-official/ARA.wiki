@@ -13,7 +13,19 @@
 * `document.querySelector('body').remove();`
     * body tag 제거!!
     * console 창 켜서 수행 해보자
-* body tag 에 있는 모든 text 를 가져와서 `document.querySelector('body').innerText`, 그 결과를 bodyText 라는 변수에 담는다.
+* body tag 에 있는 모든 text 를 가져와서, 그 결과를 bodyText 라는 변수에 담는다.
+    * `var bodyText = document.querySelector('body').innerText;`
+* 쪼갬
+    * `bodyText.split(' ')`
+* 쪼갠 뒤, 단어 갯수 counting
+    * `bodyText.split(' ').length;`
+* 쪼갠 뒤, 단어 갯수 counting 후, bodyNum 이라는 변수에 담는다.
+    * `var bodyNum = bodyText.split(' ').length;`
+* bodyText 에 `the` 가 몇 개 있는지 확인
+    * `bodyText.match('the');` 라고 하면... 안된다고
+    * `bodyText.match(new RegExp('\\bthe\\b', 'gi'));`
+        * g : bodyText 전체에서 the 를 뒤져봄
+        * i : 대소문자 구분 x
 
 ### 3.
 ### 4.
