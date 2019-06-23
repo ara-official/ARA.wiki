@@ -52,7 +52,7 @@
 1. [React - 생코](https://github.com/ara-official/ARA/wiki/front__tofu89223__react)
 1. chrome extension 따라 만들어 보기
     * [따라해보기 - 단어 카운팅 등](https://github.com/ara-official/ARA/wiki/front__tofu89223__boilerplate_react)
-    * [chrome extension app 마켓에 등록하기](https://github.com/ara-official/ARA/wiki/front__tofu89223__upload_chrome_extension)
+    * [chrome extension app 마켓에 등록하기 - ***5 달러 !!!***](https://github.com/ara-official/ARA/wiki/front__tofu89223__upload_chrome_extension)
     * [(TODO) react 에서 chrome extension 만들기](https://github.com/ara-official/ARA/wiki/front__tofu89223__chrome_extension_simple_example)
     * 참고
         * [react chrome extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/related?hl=ko) 
