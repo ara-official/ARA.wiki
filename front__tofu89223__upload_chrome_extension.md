@@ -1,5 +1,7 @@
 > chrome extension app 마켓에 등록하기
 
+> chrome app 마켓에 등록하려면.. 5 달러 내야하넹...ㅜㅜ
+
 # [따라해보자](https://youtu.be/jBSTPdCfUUw)
 * google chrome app store
 * login
