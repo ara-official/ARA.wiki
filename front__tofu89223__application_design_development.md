@@ -3,9 +3,10 @@
 * 선행 학습 : javascript, react, chrome extension, 보일러 플레이트 프로젝트, web crawling ...
 * 동작 환경 : Chrome
 
-* 기타 idea
+* 기타 idea (chrome extension)
 > 유튜브 수익 추정 프로그램
 > 인터넷 속도 띄워주는 프로그램
+> 웹 페이지 종류에 따라서, 자동으로 분류해주는 프로그램
 
 2. 어플 이름
 * 필터
