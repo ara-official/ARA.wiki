@@ -39,6 +39,8 @@
 * 선행 학습 2
     - [ ] react
     - [ ] 보일러 플레이트 프로젝트
+* - [ ] [SRS(Software requirements specification, 요구사항명세서)](front__tofu89223__srs)
+
 ### 학습 정리
 1. [자스 매우 기본 - 숫자와문자, 변수, 비교연산자, 조건문, 논리연산자, boolean의대체제, 반복문, 함수, 배열, 객체, 모듈, 라이브러리, UI와API, 정규표현식](https://github.com/ara-official/ARA/wiki/front__tofu89223__javascript_basic_study)
     * [(참고) 생활코딩 - 자스 사전](https://opentutorials.org/course/50)
