@@ -30,7 +30,16 @@
 * [JavaScript 응용] TODO
 
 ## [SMS 계획](https://github.com/ara-official/ARA/wiki/front__tofu89223__application_design_development)
-> 스터디 목표 : 자스 기본 학습, React 복습, Node.js 학습
+### 스터디 목표
+* 선행 학습
+    - [x] javascript basic
+    - [x] chrome extension basic
+    - [ ] Regular expression
+    - [ ] web crawling
+* 선행 학습 2
+    - [ ] react
+    - [ ] 보일러 플레이트 프로젝트
+### 학습 정리
 1. [자스 매우 기본 - 숫자와문자, 변수, 비교연산자, 조건문, 논리연산자, boolean의대체제, 반복문, 함수, 배열, 객체, 모듈, 라이브러리, UI와API, 정규표현식](https://github.com/ara-official/ARA/wiki/front__tofu89223__javascript_basic_study)
     * [(참고) 생활코딩 - 자스 사전](https://opentutorials.org/course/50)
     * [(참고) google apps script](https://developers.google.com/apps-script/)
