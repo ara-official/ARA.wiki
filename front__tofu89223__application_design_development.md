@@ -1,6 +1,12 @@
 # 1. 목표
 * 웹 페이지 상, 특정 text 를 내가 원하는 text 로 `변환`하거나 text를 `강조(highlighting)` 하는 기능 구현
-* 선행 학습 : javascript, react, chrome extension, 보일러 플레이트 프로젝트, web crawling ...
+* 선행 학습
+    - [x] javascript
+    - [ ] chrome extension
+    - [ ] react
+    - [ ] Regular expression
+    - [ ] web crawling ...
+    - [ ] 보일러 플레이트 프로젝트
 * 동작 환경 : Chrome
 
 * 기타 idea (chrome extension)
