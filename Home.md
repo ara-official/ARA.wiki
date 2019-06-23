@@ -34,8 +34,9 @@
 * 선행 학습
     - [x] javascript basic
     - [x] chrome extension basic
+        - [ ] content page 를 직접 변경하는 방법 찾아봐야 함
     - [ ] Regular expression
-    - [ ] web crawling
+    - [ ] (x) web crawling
 * 선행 학습 2
     - [ ] react
     - [ ] 보일러 플레이트 프로젝트
