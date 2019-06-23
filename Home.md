@@ -48,3 +48,12 @@
         * [(참고의 참고) 정규표현식 시각화](https://regexper.com/)
 1. [자스 + 웹브라우저 기본](https://github.com/ara-official/ARA/wiki/front__tofu89223__javascript_basic_study_2)
 1. [React - 생코](https://github.com/ara-official/ARA/wiki/front__tofu89223__react)
+1. chrome extension 따라 만들어 보기
+    * [따라해보기 - 단어 카운팅 등](https://github.com/ara-official/ARA/wiki/front__tofu89223__boilerplate_react)
+    * [chrome extension app 마켓에 등록하기](https://github.com/ara-official/ARA/wiki/front__tofu89223__upload_chrome_extension)
+    * [(TODO) react 에서 chrome extension 만들기](https://github.com/ara-official/ARA/wiki/front__tofu89223__chrome_extension_simple_example)
+    * 참고
+        * [react chrome extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/related?hl=ko) 
+        * [react 로 chrome extension 개발하기](https://www.letmecompile.com/chrome-extension-with-react/)
+            * react 로 개발할 경우, front-end 위한 server 필요함 (단점)
+1. [정규표현식(Regular expression)](https://github.com/ara-official/ARA/wiki/front__tofu89223__Regular-expression)
