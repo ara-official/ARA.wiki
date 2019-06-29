@@ -31,6 +31,7 @@
 
 ## [SMS 계획](https://github.com/ara-official/ARA/wiki/front__tofu89223__application_design_development)
 ### 스터디 목표
+* [학습 Logging](https://github.com/ara-official/ARA/wiki/front__tofu89223__history)
 * 선행 학습
     - [x] javascript basic
     - [x] chrome extension basic
