@@ -1,1 +1,41 @@
-> 20190630
+# 20190630 새벽
+- [ ] chrome extension 상에, 인터넷 속도 긁어와서 띄워 보려고 하는데...
+    - [ ] [front-end web crawler 찾기](https://zero-gravity.tistory.com/219)
+    - [ ] javascript window 객체
+    - [ ] javascript document 객체
+
+# 20190630 오후
+- [ ] [chrome extension] guide(https://developer.chrome.com/extensions)
+### 확장기능(extensions) 이란?
+> Extensions are small software programs that customize the browsing experience. They enable users to tailor Chrome functionality and behavior to individual needs or preferences. They are built on web technologies such as HTML, JavaScript, and CSS.
+
+    * 확장기능(extension)은 Chrome browser 를 customize 하는 small software 이다.
+    * 확장기능은 개인의 필요나 선호에 맞춰 Chrome 기능 및 행동을 재단?(tailor) 하는 것을 가능토록 한다.
+    * 확장기능은 웹 기술(HTML, JavaScript 및 CSS)로 만들어 진다.
+
+> An extension must fulfill a single purpose that is narrowly defined and easy to understand. A single extension can include multiple components and a range of functionality, as long as everything contributes towards a common purpose.
+
+> 참고 : [single purpose](https://developer.chrome.com/extensions/single_purpose)
+
+    * 확장기능은 간단 명료한? 단일 목적(single purpose)을 충족 시켜야만 한다.
+    * 단일 확장기능은 목적(common purpose)에 맞는 한, 여러 컴포넌트 및 다양한? 기능을 포함할 수 있다.
+
+> User interfaces should be minimal and have intent. They can range from a simple icon, such as the Google Mail Checker extension shown on the right, to overriding an entire page.
+> <img src="https://developer.chrome.com/static/images/index/gmail-small.png"/>
+
+    * UI 는 minimal 하며 의도(intent) 가 있어야 한다.
+    * ...
+
+> Extension files are zipped into a single .crx package that the user downloads and installs. This means extensions do not depend on content from the web, unlike ordinary web apps.
+
+    * Extension file 은 사용자가 다운로드 하고 설치 할 수 있는, 1개의 .crx 패키지로 압축된다.
+    * 이는 확장기능이 웹이나 기존 웹앱에 의존되지 않음을 의미한다.
+
+> Extensions are distributed through the Chrome Developer Dashboard and published to the Chrome Web Store. For more information, see the store developer documentation.
+
+> [store developer documentation](http://code.google.com/chrome/webstore)
+
+    * 확장기능은 크롬 개발자 데쉬보드 에 배포되고, 크롬 웹 스토어에 출시 된다.
+    * 더 많은 정보는 store developer documentation 를 참고.
+
+
