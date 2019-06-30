@@ -9,43 +9,39 @@
 ### 확장기능(extensions) 이란?
 > Extensions are small software programs that customize the browsing experience. They enable users to tailor Chrome functionality and behavior to individual needs or preferences. They are built on web technologies such as HTML, JavaScript, and CSS.
 
-    * 확장기능(extension)은 Chrome browser 를 customize 하는 small software 이다.
-    * 확장기능은 개인의 필요나 선호에 맞춰 Chrome 기능 및 행동을 재단?(tailor) 하는 것을 가능토록 한다.
-    * 확장기능은 웹 기술(HTML, JavaScript 및 CSS)로 만들어 진다.
+* 확장기능(extension)은 Chrome browser 를 customize 하는 small software 이다.
+* 확장기능은 개인의 필요나 선호에 맞춰 Chrome 기능 및 행동을 재단?(tailor) 하는 것을 가능토록 한다.
+* 확장기능은 웹 기술(HTML, JavaScript 및 CSS)로 만들어 진다.
 
-> An extension must fulfill a single purpose that is narrowly defined and easy to understand. A single extension can include multiple components and a range of functionality, as long as everything contributes towards a common purpose.
+> An extension must fulfill a [single purpose](https://developer.chrome.com/extensions/single_purpose) that is narrowly defined and easy to understand. A single extension can include multiple components and a range of functionality, as long as everything contributes towards a common purpose.
 
-> 참고 : [single purpose](https://developer.chrome.com/extensions/single_purpose)
-
-    * 확장기능은 간단 명료한? 단일 목적(single purpose)을 충족 시켜야만 한다.
-    * 단일 확장기능은 목적(common purpose)에 맞는 한, 여러 컴포넌트 및 다양한? 기능을 포함할 수 있다.
+* 확장기능은 간단 명료한? 단일 목적(single purpose)을 충족 시켜야만 한다.
+* 단일 확장기능은 목적(common purpose)에 맞는 한, 여러 컴포넌트 및 다양한? 기능을 포함할 수 있다.
 
 > User interfaces should be minimal and have intent. They can range from a simple icon, such as the Google Mail Checker extension shown on the right, to overriding an entire page.
 > <img src="https://developer.chrome.com/static/images/index/gmail-small.png"/>
 
-    * UI 는 minimal 하며 의도(intent) 가 있어야 한다.
-    * ...
+* UI 는 minimal 하며 의도(intent) 가 있어야 한다.
+* ...
 
 > Extension files are zipped into a single .crx package that the user downloads and installs. This means extensions do not depend on content from the web, unlike ordinary web apps.
 
-    * Extension file 은 사용자가 다운로드 하고 설치 할 수 있는, 1개의 .crx 패키지로 압축된다.
-    * 이는 확장기능이 웹이나 기존 웹앱에 의존되지 않음을 의미한다.
+* Extension file 은 사용자가 다운로드 하고 설치 할 수 있는, 1개의 .crx 패키지로 압축된다.
+* 이는 확장기능이 웹이나 기존 웹앱에 의존되지 않음을 의미한다.
 
-> Extensions are distributed through the Chrome Developer Dashboard and published to the Chrome Web Store. For more information, see the store developer documentation.
+> Extensions are distributed through the Chrome Developer Dashboard and published to the Chrome Web Store. For more information, see the [store developer documentation](http://code.google.com/chrome/webstore).
 
-> [store developer documentation](http://code.google.com/chrome/webstore)
-
-    * 확장기능은 크롬 개발자 데쉬보드 에 배포되고, 크롬 웹 스토어에 출시 된다.
-    * 더 많은 정보는 store developer documentation 를 참고.
+* 확장기능은 크롬 개발자 데쉬보드 에 배포되고, 크롬 웹 스토어에 출시 된다.
+* 더 많은 정보는 store developer documentation 를 참고.
 
 ### Hello Extensions
 > Take a small step into extensions with this quick Hello Extensions example. Start by creating a new directory to store the extension's files, or download them from the sample page.
 
-    * 확장기능 파일을 저장하기 위한 새로운 디렉토리를 생성하고, sample page 를 다운받자.
+* 확장기능 파일을 저장하기 위한 새로운 디렉토리를 생성하고, sample page 를 다운받자.
 
 > Next, add a file called manifest.json and include the following code:
 
-    * 아래와 같은 manifest.json 파일을 추가해야 한다.
+* 아래와 같은 manifest.json 파일을 추가해야 한다.
 
 <pre><code>
   {
@@ -56,12 +52,13 @@
   }
 </code></pre>
 
-> Every extension requires a manifest, though most extensions will not do much with just the manifest. For this quick start, the extension has a popup file and icon declared under the browser_action field:
+> Every extension requires a manifest, though most extensions will not do much with just the manifest. For this quick start, the extension has a popup file and icon declared under the [browser_action](https://developer.chrome.com/browserAction)
+ field:
 
-    * 모든 확장기능은 manifest 가 필요하다. (대부분의 확장기능은 딸랑 manifest 정도만 있으면 됨)
-    * 빨리 시작해보기 위해, popup 파일이랑 icon 정도만 `browser_action` 필드에 적어주자
+* 모든 확장기능은 manifest 가 필요하다. (대부분의 확장기능은 딸랑 manifest 정도만 있으면 됨)
+* 빨리 시작해보기 위해, popup 파일이랑 icon 정도만 `browser_action` 필드에 적어주자
 
-<pre><code>
+<pre><code>  
   {
     "name": "Hello Extensions",
     "description" : "Base Level Extension",
@@ -72,4 +69,60 @@
       "default_icon": "hello_extensions.png"
     }</b>
   }
-</code><pre>
+</code></pre>
+
+> Download [hello_extensions.png](https://developer.chrome.com/static/images/index/hello_extensions.png) here and then create a file titled `hello.html`:
+
+* ...
+
+<pre><code>
+  &lt;html>
+    &lt;body>
+      &lt;h1>Hello Extensions&lt;/h1>
+    &lt;/body>
+  &lt;/html>
+</code></pre>
+
+> The extension now displays `hello.html` when the icon is clicked. The next step is to include a command in the manifest.json that enables a keyboard shortcut. This step is fun, but not necessary:
+
+* 이후에, 확장기능 만든 다음에, icon 클릭하면 `hello.html` 이 뜰 것임.
+
+<pre><code>
+  {
+    "name": "Hello Extensions",
+    "description" : "Base Level Extension",
+    "version": "1.0",
+    "manifest_version": 2,
+    "browser_action": {
+      "default_popup": "hello.html",
+      "default_icon": "hello_extensions.png"
+    },
+    "commands": {
+      "_execute_browser_action": {
+        "suggested_key": {
+          "default": "Ctrl+Shift+F",
+          "mac": "MacCtrl+Shift+F"
+        },
+        "description": "Opens hello.html"
+      }
+    }
+  
+  }
+</code></pre>
+
+> The last step is to install the extension on your local machine.
+
+* 마지막 단계, local 에 크롬 확장기능 설치하기.
+
+> Navigate to `chrome://extensions` in your browser. You can also access this page by clicking on the Chrome menu on the top right side of the Omnibox, hovering over ***More Tools*** and selecting ***Extensions***.
+Check the box next to Developer Mode.
+Click Load Unpacked Extension and select the directory for your "Hello Extensions" extension.
+Congratulations! You can now use your popup-based extension by clicking the hello_world.png icon or by pressing Ctrl+Shift+F on your keyboard.
+
+* 검색창에 `chrome://extensions` 입력. 
+* 그런 다음 우측 상단, 계발자 모드 활성화 시키고, `압축해제된 활성 프로그램을 로드합니다.` 클릭.
+* 위에서 추가한 디렉터리를 선택 하고, 불러온다.
+* 그러면 우측 상단에 icon 이 추가 될 것임.
+
+
+
