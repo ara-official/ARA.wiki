@@ -38,4 +38,38 @@
     * 확장기능은 크롬 개발자 데쉬보드 에 배포되고, 크롬 웹 스토어에 출시 된다.
     * 더 많은 정보는 store developer documentation 를 참고.
 
+### Hello Extensions
+> Take a small step into extensions with this quick Hello Extensions example. Start by creating a new directory to store the extension's files, or download them from the sample page.
 
+    * 확장기능 파일을 저장하기 위한 새로운 디렉토리를 생성하고, sample page 를 다운받자.
+
+> Next, add a file called manifest.json and include the following code:
+
+    * 아래와 같은 manifest.json 파일을 추가해야 한다.
+
+<pre><code>
+  {
+    "name": "Hello Extensions",
+    "description" : "Base Level Extension",
+    "version": "1.0",
+    "manifest_version": 2
+  }
+</code></pre>
+
+> Every extension requires a manifest, though most extensions will not do much with just the manifest. For this quick start, the extension has a popup file and icon declared under the browser_action field:
+
+    * 모든 확장기능은 manifest 가 필요하다. (대부분의 확장기능은 딸랑 manifest 정도만 있으면 됨)
+    * 빨리 시작해보기 위해, popup 파일이랑 icon 정도만 `browser_action` 필드에 적어주자
+
+<pre><code>
+  {
+    "name": "Hello Extensions",
+    "description" : "Base Level Extension",
+    "version": "1.0",
+    "manifest_version": 2,
+    <b>"browser_action": {
+      "default_popup": "hello.html",
+      "default_icon": "hello_extensions.png"
+    }</b>
+  }
+</code><pre>
