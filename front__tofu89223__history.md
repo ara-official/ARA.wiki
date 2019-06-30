@@ -86,6 +86,7 @@
 > The extension now displays `hello.html` when the icon is clicked. The next step is to include a command in the manifest.json that enables a keyboard shortcut. This step is fun, but not necessary:
 
 * 이후에, 확장기능 만든 다음에, icon 클릭하면 `hello.html` 이 뜰 것임.
+* 아래는 `단축키` 추가 하는 것 설명 임.
 
 <pre><code>
   {
@@ -97,7 +98,7 @@
       "default_popup": "hello.html",
       "default_icon": "hello_extensions.png"
     },
-    "commands": {
+    <b>"commands": {
       "_execute_browser_action": {
         "suggested_key": {
           "default": "Ctrl+Shift+F",
@@ -105,7 +106,7 @@
         },
         "description": "Opens hello.html"
       }
-    }
+    }</b>
   
   }
 </code></pre>
