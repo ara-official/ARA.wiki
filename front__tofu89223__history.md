@@ -128,4 +128,70 @@ Congratulations! You can now use your popup-based extension by clicking the hell
 
 ### -크롬 확장기능 써보기 끝-
 
+# 20190702(화)
+
+### [Add Instruction](https://developer.chrome.com/extensions/getstarted)
+
+> Although the extension has been installed, it has no instruction. Introduce a [background script](https://developer.chrome.com/background_pages.html) by creating a file titled `background.js`, or downloading it [here](https://developer.chrome.com/extensions/examples/tutorials/get_started/background.js), and placing it inside the extension directory.
+
+* 확장기능은 설치 됐지만, instruction 이 없다.
+    * instruction ?
+* background.js 를 다운받아서, 확장기능 디렉토리에 넣자.
+
+> Background scripts, and many other important components, must be registered in the manifest. Registering a background script in the manifest tells the extension which file to reference, and how that file should behave.
+
+* Background scripts 등과 같은 중요 컴포넌트는, manifest 에 추가되어야 한다.
+* 쉽게 말해서, manifest 에 컴포넌트 등록해야 확장기능이 어떤 파일을 참조할지 인지한다.
+
+<pre><code>
+  {
+    "name": "Getting Started Example",
+    "version": "1.0",
+    "description": "Build an Extension!",
+    <b>"background": {
+      "scripts": ["background.js"],
+      "persistent": false
+    },</b>
+    "manifest_version": 2
+  }
+</code></pre>
+
+> The extension is now aware that it includes a non-persistent background script and will scan the registered file for important events it needs to listen for.
+
+* 이제 확장기능은 non-persistent background script를 인지하고, listen 이 필요한 중요 이벤트를 위해 등록된 파일을 스캔할 수 있다.
+    * 뭔말?
+
+> This extension will need information from a persistent variable as soon as its installed. Start by including a listening event for [runtime.onInstalled](https://developer.chrome.com/runtime#event-onInstalled) in the background script. Inside the onInstalled listener, the extension will set a value using the [storage](https://developer.chrome.com/storage) API. This will allow multiple extension components to access that value and update it.
+
+* 이 확장기능은 설치?되자마자 persistent variable 정보를 필요로 하게 된다.
+* 이를 위해, background script 내의 `runtime.onInstalled` 를 위한 listening event를 포함하며 시작한다.
+* `onInstalled` 리스너 내에, 확장기능이 storage API 를 이용해 값을 설정할 것이다.
+* 이것은, multiple 확장기능 컴포넌트가 값 접근 및 값 갱신 하는 것을 허용할 수 있다.
+
+<pre><code>
+  chrome.runtime.onInstalled.addListener(function() {
+    chrome.storage.sync.set({color: '#3aa757'}, function() {
+      console.log("The color is green.");
+    });
+  });
+</code></pre>
+
+> Most APIs, including the [storage](https://developer.chrome.com/storage) API, must be registered under the `"permissions"` field in the manifest for the extension to use them.
+
+<pre><code>
+  {
+    "name": "Getting Started Example",
+    "version": "1.0",
+    "description": "Build an Extension!",
+    <b>"permissions": ["storage"],</b>
+    "background": {
+      "scripts": ["background.js"],
+      "persistent": false
+    },
+    "manifest_version": 2
+  }
+</code></pre>
+
+* `storage` API 를 포함하는 대부분의 API는 사용되기 위해서 반드시 확장기능 manifest 내의 `permissions` 필드에 등록되야 한다.
+
 
