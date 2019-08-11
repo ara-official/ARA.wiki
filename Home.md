@@ -1,3 +1,7 @@
+# 스터디 기록
+* [20190811 4시간 프로젝트](https://github.com/ara-official/ARA/wiki/20190811_4시간_프로젝트)
+
+---
 > [Home old](https://github.com/ara-official/ARA/wiki/Home__old)
 
 # ARA 팀원의 Study 기록입니다.
