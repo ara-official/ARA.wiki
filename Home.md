@@ -1,5 +1,7 @@
 # ARA part 2
-* [mac 에 mongo db 설치](https://github.com/ara-official/ARA/wiki/ara_part_2__install_mongoDB__mac)
+* (STEP 1) [mac 에 mongo db 설치](https://github.com/ara-official/ARA/wiki/ara_part_2__install_mongoDB__mac)
+* (STEP 2) mongodb + RESTful API 연동? test
+    * 참고 : https://poiemaweb.com/mongoose
 
 ---
 
