@@ -1,8 +1,11 @@
 # ARA part 2
+## study
 * (STEP 1) [mac 에 mongo db 설치](https://github.com/ara-official/ARA/wiki/ara_part_2__install_mongoDB__mac)
 * (STEP 2) mongodb + RESTful API 연동? test
     * 참고 : https://poiemaweb.com/mongoose
-
+* (STEP 3) call 지옥 관련한 study
+## project start!
+* (STEP 1) 코드 modulization 위한 디렉터리 구조 정리.
 ---
 
 # 스터디 기록
