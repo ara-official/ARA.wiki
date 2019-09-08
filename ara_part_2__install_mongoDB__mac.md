@@ -1,7 +1,7 @@
 
 # MongoDB 공식 홈페이지에서 MongoDB Compass 다운 받아 설치
 * [MongoDB Compass](https://www.mongodb.com/download-center/compass)
-* 그냥.. 설치 받아서 해!
+* 그냥.. 공홈에서 다운 받아서 설치해!
 
 # (x 이 방법 안됨) mac 에 mongo db 설치하기
 * [MongoDB install](http://semantics.kr/맥mac에서-몽고db-설치하기-how-to-install-mongodb-on-mac/)
