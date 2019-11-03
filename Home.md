@@ -1,4 +1,29 @@
 # ARA part 2
+## Schedule
+* [TODO] front-end
+    * key word search (현재는 단어가 완벽히 맞아야 검색 됨) (3 hour)
+    * directory refactoring (3 hour)
+* [TODO] back-end
+    * front-end 와 연결 (3 hour)
+    * DB 조회
+    * DB Processing for REST API
+* [TODO] common
+    * rest api 연결 (3 hour)
+    * login
+         * login API 사용해보기 (3 hour)
+    * security (3 hour)
+
+## `11-04 ~ 11-10 (월 ~ 일)`
+* [common] front-end 와 back-end 연결
+    * MongoDB 환경 설정 (1 hour)
+    * CRUD 동작 확인 (2 hour)
+        * Create
+        * Read
+        * Update
+        * Delete
+* [front] react directory refac (2 hour)
+* [scheduling] 모여서 다음주 작업 정하기
+
 ## study
 * (STEP 1) [mac 에 mongo db 설치](https://github.com/ara-official/ARA/wiki/ara_part_2__install_mongoDB__mac)
 * (STEP 2) mongodb + RESTful API 연동? test
